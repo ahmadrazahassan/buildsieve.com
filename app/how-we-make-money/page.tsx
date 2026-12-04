@@ -46,7 +46,7 @@ export default function MoneyPage() {
         <h2>Current partners</h2>
         <p>
           {anyAffiliate()
-            ? "Base44, through the Impact affiliate network. More partners will be listed here alphabetically. The order is not a ranking."
+            ? "Base44, through the Impact affiliate network, and pdfFiller, through the Awin affiliate network. Partners are listed alphabetically. The order is not a ranking."
             : "None yet. When we add partners, they will be listed here alphabetically. The order is not a ranking."}
         </p>
       </section>

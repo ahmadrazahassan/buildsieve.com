@@ -1,0 +1,337 @@
+slug: pdffiller
+name: pdfFiller
+status: published
+verification: verified
+website: "https://www.pdffiller.com"
+logo:
+  file: "/logos/pdffiller.svg"
+  page: "https://www.pdffiller.com"
+  url: "https://mkt-cf.pdffiller.com/mrk/favicons/favicon.svg"
+  accessed: 2026-12-04
+vendor:
+  legalName: "airSlate, Inc. (copyright notice on pdffiller.com)"
+  status: active
+categories:
+  - pdf-editors
+summary: "Online PDF editor from airSlate for editing, fillable forms, faxing and e-signatures. From $8 a month billed annually, with a 30-day free trial."
+build:
+  - documents
+audience:
+  - small-business
+  - freelancer
+  - agency
+technicalLevel: no-code
+freePlan: false
+trialDays: 30
+refundDays: 180
+centralQuestion: "Is pdfFiller worth paying for if you edit, fill and sign PDFs every week?"
+bestFor: "Freelancers, small businesses and office teams that edit, fill and fax PDFs every week and are happy to pay for a year up front."
+notIdealFor: "Anyone who needs a PDF editor a few times a year, since there is no free plan, and anyone who wants to send documents for signature without paying for Premium."
+editorial: "pdfFiller is a browser-based PDF editor from airSlate. Every plan edits, fills, converts and faxes PDFs; Plus adds templates and fillable fields, and Premium adds signature requests through signNow and the US Legal Forms library. Billed annually it costs $8 to $15 a month; month-to-month it costs $20 to $40, so the billing choice matters more than the plan choice. The trial renews into a paid plan unless you cancel in time."
+pros:
+  - "Billed annually, Basic costs $8 a month, $96 for the year, and already edits, fills, converts to Word and faxes PDFs."
+  - "Premium, at $15 a month billed annually, includes signature requests through signNow with signNow's Premium plan and the US Legal Forms library."
+  - "The pricing page states full refunds within 180 days, requested through live chat or email."
+  - "The features page lists AI summaries, questions about a document, translation and automatic field detection."
+  - "SOC 2 Type II certified per the security page, with the report available from support and a DPA linked from the terms."
+  - "Eligible users get a 30-day free trial, according to pdfFiller's own trial guide."
+cons:
+  - "There is no free plan: after the trial, premium features need a subscription."
+  - "Month-to-month prices are $20, $30 and $40, against $8, $12 and $15 a month billed annually."
+  - "Sending documents for signature, the legal forms library and payment collection are on Premium only."
+  - "Receiving faxes costs extra, from $9.99 to $19.99 a month depending on the plan."
+  - "The trial can turn into a paid subscription unless you cancel within the time shown in your account."
+  - "After the subscription ends, you must ask for access within 30 days to download your files, or they may be deleted."
+review:
+  - id: what-you-get
+    heading: "An editor, a form filler and a fax line in one browser tab"
+    body:
+      - "pdfFiller runs in your browser. Its pricing page lists editing, filling, drawing, printing, saving and faxing on every plan, along with erasing, highlighting and rewriting text, merging and rearranging pages, and converting PDFs to editable Word files. The features page adds conversion to and from Excel, PowerPoint and JPEG, compression, splitting, password protection, watermarks, page numbers and a spell check."
+      - "The pricing page also describes an online library of over 25 million fillable documents that you can search from your account. That is pdfFiller's own figure. If the form you need is in it, you open it already fillable instead of adding the fields yourself."
+      - "pdfFiller belongs to airSlate, Inc., which holds the copyright on the site. Premium's signature requests run on signNow, and its legal forms come from US Legal Forms; the contracting entity table lists airSlate Legal Forms, Inc. among the airSlate companies."
+    sources:
+      - title: "pdfFiller plans and pricing"
+        url: "https://www.pdffiller.com/en/services.htm"
+        accessed: 2026-12-04
+      - title: "pdfFiller features"
+        url: "https://www.pdffiller.com/en/features.htm"
+        accessed: 2026-12-04
+      - title: "pdfFiller Contracting Entity Table (updated October 1, 2026)"
+        url: "https://www.pdffiller.com/en/contracting-entities"
+        accessed: 2026-12-04
+  - id: price
+    heading: "Annual billing costs less than half"
+    body:
+      - "Billed annually, Basic costs $8 a month, Plus $12 and Premium $15. You pay the year up front: $96, $144 or $180. pdfFiller's own trial guide makes the same point, explaining that a price per month billed annually is the monthly equivalent of one annual charge."
+      - "Month-to-month, the same plans cost $20, $30 and $40. A year of Basic on monthly billing comes to $240, which is $144 more than paying annually. The page labels annual billing as a 60% saving on Basic and Plus and 62% on Premium, which matches those figures."
+      - "Monthly billing still makes sense for a short job. If you need an editor for one month to finish a batch of contracts, $20 once costs less than $96 for a year, as long as you cancel before the next charge."
+      - "Receiving faxes is an extra monthly charge: $19.99 on Basic, $14.99 on Plus and $9.99 on Premium. Sending faxes is listed on every plan. The trial guide adds that taxes may be charged on top, depending on where you live."
+      - "For teams, the Business tab lists Basic for Enterprise at $8 a month with a minimum of 20 users and Premium for Enterprise at $15 a month with a minimum of 10 users, both with an annual commitment and sold through sales. Premium for Enterprise adds single sign-on, a 99.9% uptime SLA, Zapier and custom cloud integrations. Basic for Enterprise lists HIPAA compliance marked with a dollar sign in parentheses, which suggests an extra charge; ask sales for the price."
+    sources:
+      - title: "pdfFiller plans and pricing"
+        url: "https://www.pdffiller.com/en/services.htm"
+        accessed: 2026-12-04
+      - title: "pdfFiller free trial: how it works and how to cancel before renewal (pdfFiller blog, August 7, 2026)"
+        url: "https://blog.pdffiller.com/pdffiller-free-trial/"
+        accessed: 2026-12-04
+  - id: plans
+    heading: "What each plan adds"
+    body:
+      - "Basic covers working on documents yourself: edit, fill, draw, print, save, fax, convert to Word and use the free desktop app. Support is promised within a day."
+      - "Plus is for repeat paperwork: reusable templates, basic fillable fields, restoring earlier versions, smart tags and folders, password-protected documents and fillable forms you can host online. It is also the first plan whose card lists the free iOS and Android apps, and it promises support within 30 minutes."
+      - "Premium is the plan for collecting other people's signatures. It sends documents for signing through signNow, with signNow's Premium plan included, and adds the US Legal Forms library, which pdfFiller describes as over 85,000 state-specific forms. Web forms, custom branding, payment collection, attachments, role-based workflows, advanced recipient authentication and instant chat support complete the list."
+      - "A freelancer who fills in a few tax and client forms a month can stay on Basic. A landlord who sends leases to tenants for signature needs Premium, because signature requests do not appear on the Basic or Plus cards."
+    sources:
+      - title: "pdfFiller plans and pricing"
+        url: "https://www.pdffiller.com/en/services.htm"
+        accessed: 2026-12-04
+  - id: ai
+    heading: "AI tools, as pdfFiller lists them"
+    body:
+      - "The features page has an AI tools group: automated document preparation that detects fields and assigns recipients before you send a document for signing, OCR for scanned files, cleanup of scanned documents, summaries, translation, answers to questions about a document's content, context-aware search and creating documents with AI."
+      - "pdfFiller's trial guide says the AI features for document creation, translation and summarization come with its subscription plans. The pricing cards do not mention AI, so if one AI tool matters to you, confirm during the trial that your plan shows it."
+      - "We report what the vendor documents, not how good the output is. Check any AI summary of a contract or form against the original before you rely on it."
+    sources:
+      - title: "pdfFiller features"
+        url: "https://www.pdffiller.com/en/features.htm"
+        accessed: 2026-12-04
+      - title: "pdfFiller free trial: how it works and how to cancel before renewal (pdfFiller blog, August 7, 2026)"
+        url: "https://blog.pdffiller.com/pdffiller-free-trial/"
+        accessed: 2026-12-04
+  - id: trial-refunds
+    heading: "The free trial, auto-renewal and the 180-day refund window"
+    body:
+      - "Eligible users can start a 30-day free trial, according to pdfFiller's trial guide dated August 7, 2026. The guide says a payment method may be required depending on the offer and where you sign up, and that the trial can roll into your chosen paid plan unless you cancel within the time shown in your account. Write down the renewal date on the day you start."
+      - "Trials started in the iPhone or Android app are billed and canceled through the App Store or Google Play, not on the website. Deleting the app does not cancel an Apple subscription."
+      - "The terms say subscriptions renew automatically for periods as long as the first one, and that price changes apply from your next period. Fees are non-refundable unless a refund policy on the website applies, and such policies cover only first-time customers who bought online without a sales representative."
+      - "The pricing page answers its refund question with full refunds within 180 days of subscription cancellation, requested through live chat or by email, and shows a 180-day badge. Read it together with the terms, which limit refund policies to first-time online purchases. If you plan to rely on it, ask support to confirm your eligibility in writing."
+    sources:
+      - title: "pdfFiller free trial: how it works and how to cancel before renewal (pdfFiller blog, August 7, 2026)"
+        url: "https://blog.pdffiller.com/pdffiller-free-trial/"
+        accessed: 2026-12-04
+      - title: "pdfFiller Terms of Service (updated March 2, 2023)"
+        url: "https://www.pdffiller.com/en/terms_of_services.htm"
+        accessed: 2026-12-04
+      - title: "pdfFiller plans and pricing"
+        url: "https://www.pdffiller.com/en/services.htm"
+        accessed: 2026-12-04
+  - id: leaving
+    heading: "Canceling and getting your files out"
+    body:
+      - "On the website you cancel under My Account, in the Subscription & Payment tab, according to the trial guide. You keep access until the current trial or paid period ends."
+      - "After that, the terms are strict. Your account and documents may become inaccessible right away. If you ask within 30 days after the subscription ends, pdfFiller will give you access to download your content with the normal download tools; after that it may delete everything."
+      - "Documents leave as standard PDFs or, through the converters, as Word, Excel, PowerPoint or image files, so the files themselves are not locked in. The trial guide's checklist for canceling includes saving signed records and exporting reusable templates, so set aside time for it if you have built up a library."
+    sources:
+      - title: "pdfFiller free trial: how it works and how to cancel before renewal (pdfFiller blog, August 7, 2026)"
+        url: "https://blog.pdffiller.com/pdffiller-free-trial/"
+        accessed: 2026-12-04
+      - title: "pdfFiller Terms of Service (updated March 2, 2023)"
+        url: "https://www.pdffiller.com/en/terms_of_services.htm"
+        accessed: 2026-12-04
+      - title: "pdfFiller features"
+        url: "https://www.pdffiller.com/en/features.htm"
+        accessed: 2026-12-04
+  - id: security
+    heading: "Security and compliance statements"
+    body:
+      - "pdfFiller's security page says it maintains SOC 2 Type II certification, audited every year, and that support will send a copy of the report on request. It also states GDPR, CCPA, FERPA and HIPAA compliance, participation in the EU-U.S. Data Privacy Framework, and PCI DSS compliance through its payment processors."
+      - "Documents are encrypted with 256-bit encryption at rest and in transit and stored on Amazon S3; the pricing FAQ says the data centers are in the US. Each document gets an audit trail with names, email addresses, IP addresses and timestamps, and senders can require signers to confirm their identity with a password, a text message or a phone call."
+      - "The terms include a data processing addendum, which matters if you handle personal data of people in the EU. For health data, a general HIPAA statement is not enough on its own: pdfFiller's own trial guide says to check the plan, the contract and whether you need a business associate agreement."
+    sources:
+      - title: "pdfFiller security and compliance"
+        url: "https://www.pdffiller.com/en/security.htm"
+        accessed: 2026-12-04
+      - title: "pdfFiller plans and pricing"
+        url: "https://www.pdffiller.com/en/services.htm"
+        accessed: 2026-12-04
+      - title: "pdfFiller Terms of Service (updated March 2, 2023)"
+        url: "https://www.pdffiller.com/en/terms_of_services.htm"
+        accessed: 2026-12-04
+      - title: "pdfFiller free trial: how it works and how to cancel before renewal (pdfFiller blog, August 7, 2026)"
+        url: "https://blog.pdffiller.com/pdffiller-free-trial/"
+        accessed: 2026-12-04
+  - id: terms
+    heading: "Other points in the terms of service"
+    body:
+      - "The terms were last updated March 2, 2023. You own your documents. The license covers personal or internal business use, and sharing your login with anyone is not allowed. By accepting the terms you also agree to marketing emails where the law allows it."
+      - "One clause is worth a question to support before heavy use. If your subscription terms set no usage limit, the default is 100 units, such as documents or transactions, per licensed user per month, with excess usage billed at list price and no duty to warn you first. The self-service plan cards we read show no document limits, so ask how this applies before you process large batches."
+      - "Liability is capped at the greater of $100 or what you paid in the 12 months before a claim. The terms include a class action waiver and a jury trial waiver. Which airSlate company you contract with, and which law applies, depends on the service, your location and your payment method; for airSlate, Inc. it is Massachusetts law."
+    sources:
+      - title: "pdfFiller Terms of Service (updated March 2, 2023)"
+        url: "https://www.pdffiller.com/en/terms_of_services.htm"
+        accessed: 2026-12-04
+      - title: "pdfFiller Contracting Entity Table (updated October 1, 2026)"
+        url: "https://www.pdffiller.com/en/contracting-entities"
+        accessed: 2026-12-04
+facts:
+  ai_summary:
+    value: "yes"
+    note: "Listed under AI tools. The trial guide says AI summaries, translation and document creation come with subscription plans."
+    source: "https://www.pdffiller.com/en/features.htm"
+    accessed: 2026-12-04
+  ai_ask_document:
+    value: "yes"
+    note: "Ask documents: answers based on the document's content."
+    source: "https://www.pdffiller.com/en/features.htm"
+    accessed: 2026-12-04
+  ai_field_detection:
+    value: "yes"
+    note: "Detects fields and assigns recipients before sending for signature; signature requests are on Premium."
+    source: "https://www.pdffiller.com/en/features.htm"
+    accessed: 2026-12-04
+  edit_existing_text:
+    value: "yes"
+    note: "Erase, highlight and rewrite PDF text on every plan."
+    source: "https://www.pdffiller.com/en/services.htm"
+    accessed: 2026-12-04
+  ocr:
+    value: "yes"
+    note: "Extracts text from scanned files."
+    source: "https://www.pdffiller.com/en/features.htm"
+    accessed: 2026-12-04
+  convert_office:
+    value: "yes"
+    note: "PDF to and from Word, Excel and PowerPoint, plus JPEG."
+    source: "https://www.pdffiller.com/en/features.htm"
+    accessed: 2026-12-04
+  redaction:
+    value: partly
+    note: "The pricing page lists blacking out confidential details; the pages we read do not say whether the text underneath is removed from the file."
+    source: "https://www.pdffiller.com/en/services.htm"
+    accessed: 2026-12-04
+  compare_documents:
+    value: unknown
+  fillable_forms:
+    value: "yes"
+    note: "Basic fillable fields from Plus; hosted web forms on Premium."
+    source: "https://www.pdffiller.com/en/services.htm"
+    accessed: 2026-12-04
+  esignature_requests:
+    value: "yes"
+    note: "Premium only, through signNow, with signNow's Premium plan included."
+    source: "https://www.pdffiller.com/en/services.htm"
+    accessed: 2026-12-04
+  mobile_apps:
+    value: "yes"
+    note: "Free iOS and Android apps are first listed on the Plus card."
+    source: "https://www.pdffiller.com/en/services.htm"
+    accessed: 2026-12-04
+  desktop_app:
+    value: "yes"
+    note: "Free desktop app listed on Basic."
+    source: "https://www.pdffiller.com/en/services.htm"
+    accessed: 2026-12-04
+  cloud_integrations:
+    value: "yes"
+    note: "Integrations with CRMs, Google Workspace and other cloud platforms, per the pricing page."
+    source: "https://www.pdffiller.com/en/services.htm"
+    accessed: 2026-12-04
+  download_after_cancel:
+    value: "yes"
+    note: "On request within 30 days after the subscription ends; files may be deleted after that."
+    source: "https://www.pdffiller.com/en/terms_of_services.htm"
+    accessed: 2026-12-04
+  human_support:
+    value: "yes"
+    note: "Within a day on Basic, within 30 minutes on Plus, instant chat on Premium."
+    source: "https://www.pdffiller.com/en/services.htm"
+    accessed: 2026-12-04
+  dpa:
+    value: "yes"
+    note: "Data Processing Addendum is part of the agreement, per the terms."
+    source: "https://www.pdffiller.com/en/dpa"
+    accessed: 2026-12-04
+  soc2:
+    value: "yes"
+    note: "Audited yearly; support sends the report on request."
+    source: "https://www.pdffiller.com/en/security.htm"
+    accessed: 2026-12-04
+plans:
+  - name: Basic (annual)
+    billing: yearly
+    termMonths: 12
+    introCents: 800
+    renewalCents: 800
+    upfrontCents: 9600
+    currencyShown: "USD ($ on the page; the same figures appear in pdfFiller's US trial guide)"
+    perSeat: false
+    limits:
+      - "Edit, fill, draw, print, save and fax PDFs"
+      - "Convert PDFs to Word"
+      - "Free desktop app"
+      - "Support within a day"
+      - "Receiving faxes: $19.99 a month extra"
+    note: "One payment for the year. Renews automatically for another year (Terms of Service, section 12.1)."
+    source: "https://www.pdffiller.com/en/services.htm"
+    accessed: 2026-12-04
+  - name: Plus (annual)
+    billing: yearly
+    termMonths: 12
+    introCents: 1200
+    renewalCents: 1200
+    upfrontCents: 14400
+    currencyShown: "USD ($ on the page; the same figures appear in pdfFiller's US trial guide)"
+    perSeat: false
+    limits:
+      - "Reusable templates and basic fillable fields"
+      - "Version history, tags, folders and password protection"
+      - "Host fillable forms online"
+      - "Free iOS and Android apps"
+      - "Support within 30 minutes"
+      - "Receiving faxes: $14.99 a month extra"
+    note: "One payment for the year. Renews automatically for another year (Terms of Service, section 12.1)."
+    source: "https://www.pdffiller.com/en/services.htm"
+    accessed: 2026-12-04
+  - name: Premium (annual)
+    billing: yearly
+    termMonths: 12
+    introCents: 1500
+    renewalCents: 1500
+    upfrontCents: 18000
+    currencyShown: "USD ($ on the page; the same figures appear in pdfFiller's US trial guide)"
+    perSeat: false
+    limits:
+      - "Signature requests through signNow, signNow Premium included"
+      - "US Legal Forms library"
+      - "Web forms, custom branding and payment collection"
+      - "Role-based workflows and advanced recipient authentication"
+      - "Instant chat support"
+      - "Receiving faxes: $9.99 a month extra"
+    note: "One payment for the year. Renews automatically for another year (Terms of Service, section 12.1)."
+    source: "https://www.pdffiller.com/en/services.htm"
+    accessed: 2026-12-04
+  - name: Basic (monthly)
+    billing: monthly
+    termMonths: 1
+    introCents: 2000
+    renewalCents: 2000
+    currencyShown: "USD ($ on the page; the same figures appear in pdfFiller's US trial guide)"
+    perSeat: false
+    limits:
+      - "Same features as Basic (annual)"
+    source: "https://www.pdffiller.com/en/services.htm"
+    accessed: 2026-12-04
+  - name: Plus (monthly)
+    billing: monthly
+    termMonths: 1
+    introCents: 3000
+    renewalCents: 3000
+    currencyShown: "USD ($ on the page; the same figures appear in pdfFiller's US trial guide)"
+    perSeat: false
+    limits:
+      - "Same features as Plus (annual)"
+    source: "https://www.pdffiller.com/en/services.htm"
+    accessed: 2026-12-04
+  - name: Premium (monthly)
+    billing: monthly
+    termMonths: 1
+    introCents: 4000
+    renewalCents: 4000
+    currencyShown: "USD ($ on the page; the same figures appear in pdfFiller's US trial guide)"
+    perSeat: false
+    limits:
+      - "Same features as Premium (annual)"
+    source: "https://www.pdffiller.com/en/services.htm"
+    accessed: 2026-12-04
+published: 2026-12-04
+lastReviewed: 2026-12-04

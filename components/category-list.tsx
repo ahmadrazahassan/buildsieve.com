@@ -35,6 +35,7 @@ const buildLabels: Record<string, string> = {
   "web-app": "Web app",
   "internal-tool": "Internal tool",
   "mobile-app": "Mobile app",
+  documents: "Documents and forms",
 };
 
 const parsers = {

@@ -11,6 +11,7 @@ type Bundle = {
   tools: Tool[];
   scores: Record<string, Record<string, ScoreResult>>;
   categories: Category[];
+  unlistedCategories: Category[];
   comparisons: Comparison[];
   useCases: UseCase[];
   guides: Guide[];
@@ -42,6 +43,27 @@ export function mainCategory(tool: Tool): Category | undefined {
   return tool.categories.map(getCategory).find(Boolean);
 }
 
+/**
+ * Category a profile uses for its label and fact list: the live one, or a published category
+ * that is not live yet because it has fewer than five profiles (it has no page of its own).
+ */
+export function profileCategory(tool: Tool): Category | undefined {
+  return mainCategory(tool) ?? tool.categories.map((s) => data.unlistedCategories.find((c) => c.slug === s)).find(Boolean);
+}
+
+/** Shown in a live category, so it has a category page, rankings and alternatives. */
+export const isListed = (tool: Tool) => mainCategory(tool) !== undefined;
+/** An AI website or app builder (not, for example, a PDF editor). */
+export const isBuilder = (tool: Tool) => profileCategory(tool)?.builder ?? false;
+
+/** Tools that can be picked in the comparison tool. */
+export const getListedTools = () => data.tools.filter(isListed);
+/** Builders in live categories: the Builder Finder, home page builder lists and builder banners use only these. */
+export const getBuilderTools = () => data.tools.filter((t) => isListed(t) && isBuilder(t));
+
+/** Categories with a fact list in use: live ones plus not-yet-live ones that have profiles. */
+export const getScoredCategories = () => [...data.categories, ...data.unlistedCategories];
+
 export function getScore(tool: Tool, category?: string): ScoreResult | undefined {
   const c = category ?? mainCategory(tool)?.slug ?? tool.categories[0];
   return data.scores[tool.slug]?.[c];
@@ -58,7 +80,7 @@ export function toolsInCategory(slug: string): Tool[] {
 }
 
 export function topTools(n: number): Tool[] {
-  return data.tools.toSorted((a, b) => scoreValue(b) - scoreValue(a) || a.name.localeCompare(b.name)).slice(0, n);
+  return getBuilderTools().toSorted((a, b) => scoreValue(b) - scoreValue(a) || a.name.localeCompare(b.name)).slice(0, n);
 }
 
 /** Alternatives: same main category, ordered by score, never by commercial status. */
@@ -71,7 +93,7 @@ export function getAlternatives(slug: string, n = 4): Tool[] {
 
 /** "Best for" list computed from the rule, never hand picked. */
 export function listUseCaseTools(u: UseCase): Tool[] {
-  return data.tools
+  return getBuilderTools()
     .filter((t) => u.rule.build.some((b) => t.build.includes(b)))
     .filter((t) => u.rule.requireFacts.every((f) => !["unknown", "no", undefined].includes(t.facts[f]?.value)))
     .toSorted((a, b) => scoreValue(b) - scoreValue(a) || a.name.localeCompare(b.name));

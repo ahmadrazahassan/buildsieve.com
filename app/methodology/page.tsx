@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { ProsePage } from "@/components/prose-page";
 import { criteria, factItems, factPoints, factLabel } from "@/lib/facts";
 import { COST_CEILING_CENTS, COST_FLOOR_CENTS } from "@/lib/score";
-import { getCategories } from "@/lib/content";
+import { getScoredCategories } from "@/lib/content";
 import { routes } from "@/lib/routes";
 import { siteConfig } from "@/site.config";
 
@@ -11,6 +11,15 @@ export const metadata: Metadata = {
   description: "Criteria, weights, fact lists, price rule and known limits of the Research Score, plus how rankings and the Builder Finder are computed.",
   alternates: { canonical: routes.methodology() },
 };
+
+/** "$60 a month for AI website builders, $150 a month for AI app builders and $30 a month for PDF editors" */
+function ceilingText(): string {
+  const parts = getScoredCategories()
+    .filter((c) => COST_CEILING_CENTS[c.slug] !== undefined)
+    // Category names start with an acronym ("AI website builders", "PDF editors"), so they stay as written.
+    .map((c) => `$${COST_CEILING_CENTS[c.slug] / 100} a month for ${c.name}`);
+  return parts.length > 1 ? `${parts.slice(0, -1).join(", ")} and ${parts.at(-1)}` : (parts[0] ?? "");
+}
 
 export default function MethodologyPage() {
   return (
@@ -47,7 +56,7 @@ export default function MethodologyPage() {
       <section>
         <h2>Fact lists per category</h2>
         <p>Each tool is scored against the list of the category it is shown in, so an app builder is not marked down for a missing blog.</p>
-        {getCategories().map((c) => (
+        {getScoredCategories().map((c) => (
           <div key={c.slug} className="mt-4">
             <p className="font-medium">{c.name}</p>
             <ul>
@@ -65,9 +74,8 @@ export default function MethodologyPage() {
         <p>
           We take the cheapest paid plan with a verified US price, ranked by renewal price, and average its cost over
           36 months, including any intro term. At or below ${COST_FLOOR_CENTS / 100} a month it earns the full 0.8
-          price part, falling to 0 at ${COST_CEILING_CENTS["ai-website-builders"] / 100} a month for website builders
-          and ${COST_CEILING_CENTS["ai-app-builders"] / 100} a month for app builders. A free plan adds 0.2. Without a
-          verified US price, the price part is 0.
+          price part, falling to 0 at {ceilingText()}. A free plan adds 0.2. Without a verified US price, the price
+          part is 0.
         </p>
       </section>
       <section>

@@ -4,11 +4,12 @@ import { Breadcrumbs } from "@/components/blocks";
 import { Promo } from "@/components/promo";
 import { ToolCard } from "@/components/tool-card";
 import { ButtonLink } from "@/components/ui";
-import { getAlternatives, getTool, getTools, mainCategory } from "@/lib/content";
+import { getAlternatives, getListedTools, getTool, mainCategory } from "@/lib/content";
 import { routes } from "@/lib/routes";
 
+// Only tools in a live category have alternatives; proxy.ts returns 404 for the others.
 export function generateStaticParams() {
-  return getTools().map((t) => ({ slug: t.slug }));
+  return getListedTools().map((t) => ({ slug: t.slug }));
 }
 
 export async function generateMetadata({ params }: PageProps<"/reviews/[slug]/alternatives">): Promise<Metadata> {
@@ -27,6 +28,7 @@ export default async function AlternativesPage({ params }: PageProps<"/reviews/[
   if (!tool) notFound();
   const category = mainCategory(tool);
   const alts = getAlternatives(tool.slug, 8);
+  if (alts.length === 0) notFound();
   const ad = tool.categories.includes("ai-app-builders") ? "competitors" : "websites";
   return (
     <>

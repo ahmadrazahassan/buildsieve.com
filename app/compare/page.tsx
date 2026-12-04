@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { Breadcrumbs } from "@/components/blocks";
 import { CompareToolView, type CompareTool } from "@/components/compare-tool";
-import { getComparisons, getTools, mainCategory, scoreValue } from "@/lib/content";
+import { getComparisons, getListedTools, mainCategory, scoreValue } from "@/lib/content";
 import { routes } from "@/lib/routes";
 
 export const metadata: Metadata = {
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 };
 
 export default function ComparePage() {
-  const tools: CompareTool[] = getTools()
+  const tools: CompareTool[] = getListedTools()
     .map((t) => {
       const c = mainCategory(t);
       return { ...t, score: scoreValue(t), category: c?.slug ?? t.categories[0], categoryName: c?.name ?? "" };

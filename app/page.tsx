@@ -9,10 +9,10 @@ import { ToolCard } from "@/components/tool-card";
 import { ToolLogo } from "@/components/tool-logo";
 import { ButtonLink, Panel, SectionHeading } from "@/components/ui";
 import {
+  getBuilderTools,
   getCategories,
   getComparisons,
   getGuides,
-  getTools,
   getUseCases,
   toolsInCategory,
   topTools,
@@ -23,7 +23,7 @@ import { siteConfig } from "@/site.config";
 export default function HomePage() {
   const categories = getCategories();
   const top = topTools(4);
-  const tools = getTools();
+  const tools = getBuilderTools();
   return (
     <>
       <JsonLd

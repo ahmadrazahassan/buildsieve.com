@@ -17,7 +17,7 @@ import { ScoreDerivation, ScoreSummary } from "@/components/score";
 import { FromPrice, ToolCard } from "@/components/tool-card";
 import { ToolLogo } from "@/components/tool-logo";
 import { ButtonLink, ExternalLink, Tag } from "@/components/ui";
-import { comparisonsFor, getAlternatives, getScore, getTool, getTools, mainCategory } from "@/lib/content";
+import { comparisonsFor, getAlternatives, getScore, getTool, getTools, isBuilder, mainCategory, profileCategory } from "@/lib/content";
 import { cheapestPaidPlan } from "@/lib/cost";
 import { formatDate } from "@/lib/format";
 import { routes } from "@/lib/routes";
@@ -49,9 +49,15 @@ const sections = [
 export default async function ToolPage({ params }: PageProps<"/reviews/[slug]">) {
   const tool = getTool((await params).slug);
   if (!tool) notFound();
+  // Live category (breadcrumb link); profileCat may also be a category that is not live yet.
   const category = mainCategory(tool);
+  const profileCat = profileCategory(tool);
+  const builder = isBuilder(tool);
   const score = getScore(tool);
   const alternatives = getAlternatives(tool.slug, 3);
+  const visibleSections = sections.filter(
+    (s) => (s.id !== "alternatives" || alternatives.length > 0) && (s.id !== "score" || score),
+  );
   const comparisons = comparisonsFor(tool.slug);
   const cheapest = cheapestPaidPlan(tool.plans);
   const shownPlans = tool.plans.filter((p) => p.billing !== "monthly" || !tool.plans.some((q) => q.billing === "yearly" && q.name.split(" (")[0] === p.name.split(" (")[0])).slice(0, 3);
@@ -83,7 +89,7 @@ export default async function ToolPage({ params }: PageProps<"/reviews/[slug]">)
         <header className="mt-8 grid gap-8 border-b border-line pb-10 md:grid-cols-12 md:items-end">
           <div className="min-w-0 md:col-span-8">
             {tool.status === "draft" && <Tag tone="draft">Draft</Tag>}
-            <p className="text-small text-muted">{category?.singular}</p>
+            <p className="text-small text-muted">{profileCat?.singular}</p>
             <div className="mt-3 flex items-center gap-4 md:gap-6">
               <ToolLogo tool={tool} size={64} eager className="size-12 md:size-16" />
               <h1 className="min-w-0 font-display text-h1 font-medium break-words">{tool.name}</h1>
@@ -106,7 +112,7 @@ export default async function ToolPage({ params }: PageProps<"/reviews/[slug]">)
         </header>
       </div>
 
-      <ProfileTabs sections={sections} />
+      <ProfileTabs sections={visibleSections} />
 
       <div className="container-site grid gap-12 py-12 lg:grid-cols-12">
         <div className="min-w-0 space-y-20 lg:col-span-8">
@@ -148,7 +154,7 @@ export default async function ToolPage({ params }: PageProps<"/reviews/[slug]">)
             <h2 id="features-h" className="mb-8 font-display text-h2 font-medium">
               Features, with sources
             </h2>
-            {category && <FactTable tool={tool} category={category.slug} />}
+            {profileCat && <FactTable tool={tool} category={profileCat.slug} />}
           </section>
 
           <section id="pricing" aria-labelledby="pricing-h">
@@ -189,7 +195,7 @@ export default async function ToolPage({ params }: PageProps<"/reviews/[slug]">)
             <ProsCons pros={tool.pros} cons={tool.cons} />
           </section>
 
-          {tool.slug !== "base44" && <Promo ad="apps" from="profile" pos={3} layout="strip" />}
+          {builder && tool.slug !== "base44" && <Promo ad="apps" from="profile" pos={3} layout="strip" />}
 
           {score && (
             <section id="score" aria-labelledby="score-h">
@@ -227,40 +233,48 @@ export default async function ToolPage({ params }: PageProps<"/reviews/[slug]">)
             </section>
           )}
 
-          <section id="alternatives" aria-labelledby="alt-h">
-            <h2 id="alt-h" className="font-display text-h2 font-medium">
-              Alternatives to {tool.name}
-            </h2>
-            <p className="mt-4 text-muted">Same category, ordered by Research Score.</p>
-            <div className="mt-8 grid gap-4 md:grid-cols-3">
-              {alternatives.map((t) => (
-                <ToolCard key={t.slug} tool={t} category={category?.slug} />
-              ))}
-            </div>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <ButtonLink href={routes.compareTool([tool.slug, ...alternatives.slice(0, 2).map((a) => a.slug)])} variant="dark">
-                Compare side by side
-              </ButtonLink>
-              <ButtonLink href={routes.finder()} variant="outline">
-                Try the Builder Finder
-              </ButtonLink>
-            </div>
-          </section>
+          {/* Hidden, not filled, while the tool's category has no other researched tools. */}
+          {alternatives.length > 0 && (
+            <section id="alternatives" aria-labelledby="alt-h">
+              <h2 id="alt-h" className="font-display text-h2 font-medium">
+                Alternatives to {tool.name}
+              </h2>
+              <p className="mt-4 text-muted">Same category, ordered by Research Score.</p>
+              <div className="mt-8 grid gap-4 md:grid-cols-3">
+                {alternatives.map((t) => (
+                  <ToolCard key={t.slug} tool={t} category={category?.slug} />
+                ))}
+              </div>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <ButtonLink href={routes.compareTool([tool.slug, ...alternatives.slice(0, 2).map((a) => a.slug)])} variant="dark">
+                  Compare side by side
+                </ButtonLink>
+                {builder && (
+                  <ButtonLink href={routes.finder()} variant="outline">
+                    Try the Builder Finder
+                  </ButtonLink>
+                )}
+              </div>
+            </section>
+          )}
         </div>
 
         <aside className="min-w-0 lg:col-span-4" aria-label="Related">
           <div className="space-y-8 lg:sticky lg:top-40">
-            <Promo
-              ad={tool.slug === "base44" ? "pricing" : tool.categories.includes("ai-app-builders") ? "competitors" : "websites"}
-              from="profile"
-              pos={2}
-              layout="card"
-            />
+            {/* Builder banners only on builder profiles; they would be off topic next to a PDF editor. */}
+            {builder && (
+              <Promo
+                ad={tool.slug === "base44" ? "pricing" : tool.categories.includes("ai-app-builders") ? "competitors" : "websites"}
+                from="profile"
+                pos={2}
+                layout="card"
+              />
+            )}
             <div className="rounded-card border border-line bg-surface p-6">
               <h2 className="font-medium">Quick facts</h2>
               <dl className="mt-4 space-y-3 text-small">
-                <Row label="Technical level" value={levelLabel[tool.technicalLevel]} />
-                <Row label="Output" value={outputLabel[tool.output]} />
+                {builder && <Row label="Technical level" value={levelLabel[tool.technicalLevel]} />}
+                {tool.output && <Row label="Output" value={outputLabel[tool.output]} />}
                 <Row label="Free plan" value={tool.freePlan ? "Yes" : "No"} />
                 <Row label="Free trial" value={tool.trialDays ? `${tool.trialDays} days` : "None stated"} />
                 <Row label="Refund window" value={tool.refundDays ? `${tool.refundDays} days` : "Unknown"} />

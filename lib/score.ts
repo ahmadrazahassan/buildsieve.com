@@ -6,6 +6,7 @@ import type { Tool } from "./schema.ts";
 export const COST_CEILING_CENTS: Record<string, number> = {
   "ai-website-builders": 6000,
   "ai-app-builders": 15000,
+  "pdf-editors": 3000,
 };
 // At or below this average monthly cost the cost criterion is full.
 export const COST_FLOOR_CENTS = 1000;

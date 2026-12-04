@@ -112,6 +112,22 @@ describe("research score", () => {
     expect(s).toBeGreaterThanOrEqual(0);
     expect(s).toBeLessThanOrEqual(10);
   });
+  it("scores a PDF editor against its own fact list and price ceiling", () => {
+    const src = { source: "https://example.com", accessed: "2026-12-04" };
+    const editor = tool({
+      categories: ["pdf-editors"],
+      build: ["documents"],
+      output: undefined,
+      freePlan: false,
+      facts: { ai_summary: { value: "yes", ...src }, app_from_prompt: { value: "yes", ...src } },
+      plans: [plan({ billing: "monthly", termMonths: 1, introCents: 2000, renewalCents: 2000 })],
+    });
+    const r = researchScore(editor, "pdf-editors");
+    // 1 of 3 AI items; the app builder fact is not on the PDF editor list and is ignored.
+    expect(r.criteria.find((c) => c.id === "ai")?.ratio).toBeCloseTo(1 / 3);
+    // $20 a month sits halfway between the $10 floor and the $30 ceiling: 0.4 of the 0.8 price part.
+    expect(r.criteria.find((c) => c.id === "cost")?.ratio).toBeCloseTo(0.4);
+  });
 });
 
 describe("finder", () => {
@@ -185,6 +201,10 @@ describe("affiliate redirect", () => {
   it("rejects ads that leave the program's tracking domain", () => {
     const bad = { ...link, ads: [{ id: "x", adId: 1, name: "X", landingPage: "https://example.com", url: "https://evil.test/c/1" }] };
     expect(checkAffiliateLinks([bad], [tool()], "2026-10-29").join()).toMatch(/tracking domain/);
+  });
+  it("keeps the program link's own query and adds Awin's clickref", () => {
+    const awin = { ...link, url: "https://www.awin1.com/cread.php?awinmid=1&awinaffid=2", subIdParam: "clickref" };
+    expect(resolveGo({ ...base, links: [awin] }).url).toBe("https://www.awin1.com/cread.php?awinmid=1&awinaffid=2&clickref=profile-2");
   });
   it("drops unknown places and non-numeric positions from the sub id", () => {
     expect(resolveGo({ ...base, from: "<script>", pos: "x" }).url).toContain("sub=unknown-0");

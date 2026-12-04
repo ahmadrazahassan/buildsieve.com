@@ -31,7 +31,7 @@ export const siteConfig = {
     registrar: "{{REGISTRAR}}",
     mail: "{{MAIL_PROVIDER}}",
     database: "{{DATABASE_PROVIDER}}",
-    affiliateNetworks: "Impact",
+    affiliateNetworks: "Impact, Awin",
     adNetwork: "{{AD_NETWORK}}",
     maxAdsPerPage: "{{MAX_ADS_PER_PAGE}}",
   },
@@ -40,7 +40,8 @@ export const siteConfig = {
     // Forms stay hidden until a mail provider is configured and named in the privacy policy.
     newsletter: false,
     contactForm: false,
-    // On since 2026-10-29: Base44 through Impact. Tools without an active link still go to the vendor untracked.
+    // On since 2026-10-29: Base44 through Impact; pdfFiller through Awin since 2026-12-04.
+    // Tools without an active link still go to the vendor untracked.
     affiliateLinks: true,
     ads: false,
     userReviews: false,

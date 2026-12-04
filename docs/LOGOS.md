@@ -15,3 +15,4 @@ Every vendor logo comes from the vendor's own website, docs site or brand page, 
 | replit | `public/logos/replit.png` | https://docs.replit.com | https://docs.replit.com/mintlify-assets/_mintlify/favicons/replit/bmCuvIiWqqoyeE2o/_generated/favicon/android-chrome-192x192.png | 2026-10-28 |
 | base44 | `public/logos/base44.png` | https://base44.com | https://media.base44.com/images/public/marketing-site-assets/branded/favicon-branded-v2.png | 2026-10-28 |
 | bubble | `public/logos/bubble.svg` | https://bubble.io/brand | https://meta-q.cdn.bubble.io/f1756386552835x162920220128838430/Logo%20%281%29.svg | 2026-10-28 |
+| pdffiller | `public/logos/pdffiller.svg` | https://www.pdffiller.com | https://mkt-cf.pdffiller.com/mrk/favicons/favicon.svg | 2026-12-04 |

@@ -76,3 +76,13 @@ The Wix plans page served to our location showed GST-inclusive prices and "USD p
 ## 2026-10-28 Affiliate links off
 
 No programs approved, so no affiliate URLs exist yet. Superseded on 2026-10-29: buttons now go through `/go/[slug]`.
+
+## 2026-12-04 pdfFiller added as the first PDF editor, with Awin
+
+- Decision: the owner asked for a pdfFiller review with its logo and affiliate link. pdfFiller is a PDF editor, not an AI website or app builder, so it gets a new category, `pdf-editors`, with its own fact list (`lib/facts.ts`, written for PDF editors in general, not from pdfFiller's feature list) and a price ceiling of $30 a month (`lib/score.ts`, shown on /methodology).
+- The existing rule stays: a category goes live only with five published profiles. Until then the category has no page and no navigation entry; the profile (/reviews/pdffiller and its pricing page) is reachable through search, the sitemap and direct links. Its alternatives page returns 404 and its Alternatives section is hidden, because there is nothing to list yet.
+- Categories gain `builder` (default true). `pdf-editors` sets it to false, so its tools stay out of the Builder Finder, the home page "Builders we cover" row and count, "Highest Research Score", best-for lists and Base44 banners. The comparison tool lists only tools in live categories. `output` is optional and `documents` is a new build type, both for non-builder tools.
+- Affiliate: Awin, advertiser 94003, link supplied by the owner and checked on 2026-12-04 (302 to pdffiller.com). Sub id goes in Awin's `clickref` parameter as `<place>-<slot>`. The How we make money page lists the partner and the privacy policy names Awin and Impact in the same commit.
+- Open: the Awin program terms for pdfFiller (brand bidding, coupon and wording rules) are not yet logged. The owner should read them before paid search.
+- Contradiction named, not resolved: the pricing FAQ promises full refunds "within 180 days of subscription cancellation", while the terms limit refund policies to first-time online self-service purchases. The profile states both and advises written confirmation.
+- Revisit: when four more PDF editors are researched, the category page goes live automatically; check the home page and navigation wording ("builders") then.

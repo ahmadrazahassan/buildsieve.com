@@ -22,3 +22,10 @@ All research done on October 28, 2026 from the vendors' own pages. Owner sign-of
 | Guides: intro vs. renewal, AI credits, export | draft for sign-off | 5 more planned |
 | Glossary: 8 terms | draft for sign-off | |
 | Legal pages | draft | Needs owner data and lawyer review |
+
+## 2026-12-04
+
+| Item | Status | Notes |
+| --- | --- | --- |
+| pdfFiller | verified | Annual and month-to-month USD prices, Business tab prices, terms, security page and trial guide read on December 4, 2026. Owner sign-off: not yet recorded |
+| PDF editors category | published, not live | Needs five published profiles before its page appears |

@@ -1,0 +1,10 @@
+tool: pdffiller
+network: "Awin"
+# Link given by the owner on 2026-12-04 (advertiser 94003). Checked 2026-12-04: it answers 302 to pdffiller.com.
+url: "https://www.awin1.com/cread.php?awinmid=94003&awinaffid=2705696"
+# Awin's click reference parameter; carries the place on our site, for example profile-0.
+subIdParam: clickref
+active: true
+added: 2026-12-04
+checked: 2026-12-04
+terms: "pdfFiller's customer Terms of Service (updated March 2, 2023) contain no rules for affiliates. The Awin program terms for pdfFiller are separate and not yet logged; read them before paid search, coupon or brand keyword use."

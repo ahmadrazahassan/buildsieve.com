@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { Breadcrumbs } from "@/components/blocks";
 import { FinderResults } from "@/components/finder";
-import { getTools, scoresBySlug } from "@/lib/content";
+import { getBuilderTools, scoresBySlug } from "@/lib/content";
 import { routes } from "@/lib/routes";
 
 export const metadata: Metadata = {
@@ -30,7 +30,7 @@ export default function FinderResultsPage() {
       </p>
       <div className="mt-10">
         <Suspense fallback={<p className="text-muted">Matching your answers.</p>}>
-          <FinderResults tools={getTools()} scores={scoresBySlug()} />
+          <FinderResults tools={getBuilderTools()} scores={scoresBySlug()} />
         </Suspense>
       </div>
     </div>

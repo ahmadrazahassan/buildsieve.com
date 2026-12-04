@@ -44,6 +44,26 @@ export const factItems: Record<string, FactItem[]> = {
     { id: "team_workspace", label: "Shared team workspace", criterion: "trust", group: "Collaboration and support" },
     { id: "dpa", label: "Data processing agreement (DPA)", criterion: "trust", group: "Collaboration and support" },
   ],
+  // Not a builder category. Written for PDF editors in general, not from one vendor's feature list.
+  "pdf-editors": [
+    { id: "ai_summary", label: "AI document summaries", criterion: "ai", group: "AI features" },
+    { id: "ai_ask_document", label: "Ask questions about a document", criterion: "ai", group: "AI features" },
+    { id: "ai_field_detection", label: "Automatic form field detection", criterion: "ai", group: "AI features" },
+    { id: "edit_existing_text", label: "Edit existing PDF text", criterion: "core", group: "Editing" },
+    { id: "ocr", label: "OCR for scanned documents", criterion: "core", group: "Editing" },
+    { id: "convert_office", label: "Convert to and from Word, Excel and PowerPoint", criterion: "core", group: "Editing" },
+    { id: "redaction", label: "Redaction that removes the hidden content", criterion: "core", group: "Editing" },
+    { id: "compare_documents", label: "Compare two versions of a document", criterion: "core", group: "Editing" },
+    { id: "fillable_forms", label: "Create fillable forms", criterion: "core", group: "Forms and signatures" },
+    { id: "esignature_requests", label: "Send documents for e-signature", criterion: "core", group: "Forms and signatures" },
+    { id: "mobile_apps", label: "iOS and Android apps", criterion: "core", group: "Access" },
+    { id: "desktop_app", label: "Desktop app", criterion: "core", group: "Access" },
+    { id: "cloud_integrations", label: "Cloud storage integrations", criterion: "portability", group: "Ownership and portability" },
+    { id: "download_after_cancel", label: "Download window after cancellation", criterion: "portability", group: "Ownership and portability" },
+    { id: "human_support", label: "Human support channel", criterion: "trust", group: "Support and data protection" },
+    { id: "dpa", label: "Data processing agreement (DPA)", criterion: "trust", group: "Support and data protection" },
+    { id: "soc2", label: "SOC 2 Type II report", criterion: "trust", group: "Support and data protection" },
+  ],
 };
 
 export const factPoints: Record<string, number> = {

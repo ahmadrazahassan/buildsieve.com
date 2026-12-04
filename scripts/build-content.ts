@@ -89,14 +89,18 @@ for (const t of pubTools) {
   for (const c of t.categories) scores[t.slug][c] = researchScore(t, c);
 }
 
+// A category goes live (own page, navigation, rankings) only with at least five published profiles.
+const isLive = (c: { slug: string }) => showDrafts || pubTools.filter((t) => t.categories.includes(c.slug)).length >= 5;
+const pubCategories = visible(categories).toSorted((a, b) => a.order - b.order);
+
 const bundle = {
   buildDate: today,
   showDrafts,
   tools: pubTools,
   scores,
-  categories: visible(categories)
-    .filter((c) => showDrafts || pubTools.filter((t) => t.categories.includes(c.slug)).length >= 5)
-    .toSorted((a, b) => a.order - b.order),
+  categories: pubCategories.filter(isLive),
+  // Published but not live yet: profiles in them still get their fact list, label and score.
+  unlistedCategories: pubCategories.filter((c) => !isLive(c)),
   comparisons: visible(comparisons).filter((c) => c.tools.every((s) => pubTools.some((t) => t.slug === s))),
   useCases: visible(useCases),
   guides: visible(guides).toSorted((a, b) => b.published.localeCompare(a.published)),

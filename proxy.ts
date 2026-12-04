@@ -12,12 +12,16 @@ const known: Record<string, Set<string>> = {
   glossary: new Set(bundle.glossary.map((g) => g.slug)),
 };
 const toolSubpages = new Set(["pricing", "alternatives"]);
+// Alternatives exist only for tools in a live category (one with at least five profiles).
+const liveCategories = new Set(bundle.categories.map((c) => c.slug));
+const withAlternatives = new Set(bundle.tools.filter((t) => t.categories.some((c) => liveCategories.has(c))).map((t) => t.slug));
 
 export function proxy(request: NextRequest) {
   const [section, slug, sub, ...rest] = request.nextUrl.pathname.split("/").filter(Boolean);
   const set = known[section];
   if (!set || !slug) return NextResponse.next();
-  const ok = set.has(slug) && rest.length === 0 && (!sub || (section === "reviews" && toolSubpages.has(sub)));
+  const subOk = !sub || (section === "reviews" && toolSubpages.has(sub) && (sub !== "alternatives" || withAlternatives.has(slug)));
+  const ok = set.has(slug) && rest.length === 0 && subOk;
   if (ok) return NextResponse.next();
   return NextResponse.rewrite(new URL("/__not-found", request.url));
 }

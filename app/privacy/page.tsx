@@ -45,6 +45,8 @@ export default function PrivacyPage() {
           The redirect logs only the tool, the page area and whether the link was an affiliate link. It does not
           store your IP address, set cookies or read your browser details. Once you leave this site, the
           vendor&apos;s privacy policy applies, and the vendor or an affiliate network may set cookies.
+          {siteConfig.flags.affiliateLinks &&
+            " The affiliate networks we currently use are Awin (for pdfFiller) and Impact (for Base44); each network's own privacy policy applies to its tracking link."}
         </p>
       </section>
       <section>

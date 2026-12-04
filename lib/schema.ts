@@ -67,6 +67,8 @@ export const buildTypes = [
   "web-app",
   "internal-tool",
   "mobile-app",
+  // Non-builder categories (for example PDF editors): documents and fillable forms.
+  "documents",
 ] as const;
 export type BuildType = (typeof buildTypes)[number];
 
@@ -108,7 +110,8 @@ export const toolSchema = z.strictObject({
   build: z.array(z.enum(buildTypes)).min(1),
   audience: z.array(z.enum(audiences)).min(1),
   technicalLevel: z.enum(["no-code", "low-code", "code-first"]),
-  output: z.enum(["hosted-site", "hosted-site-plus-export", "code-in-your-repo"]),
+  // Builder output; left out for tools that are not builders (for example PDF editors).
+  output: z.enum(["hosted-site", "hosted-site-plus-export", "code-in-your-repo"]).optional(),
   freePlan: z.boolean(),
   freePlanLimits: z.string().optional(),
   trialDays: z.number().int().nullable(),
@@ -169,6 +172,9 @@ export const categorySchema = z.strictObject({
   name: z.string(),
   singular: z.string(),
   status: z.enum(["draft", "published"]),
+  // false for categories that are not AI builders (PDF editors): their tools stay out of the
+  // Builder Finder, the home page builder lists and builder banners.
+  builder: z.boolean().default(true),
   order: z.number().int(),
   intro: z.string(),
   centralQuestion: z.string(),

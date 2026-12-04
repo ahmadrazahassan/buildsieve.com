@@ -22,3 +22,14 @@ All accessed October 28, 2026. Each fact also stores its source in the content f
 - https://bubble.io/pricing
 - https://bubble.io
 - Domain checks: https://rdap.verisign.com/com/v1/domain/
+
+## pdfFiller, accessed December 4, 2026
+
+- https://www.pdffiller.com/en/services.htm (plans and pricing; Individuals and Business tabs, FAQ answers on refunds and data storage)
+- https://www.pdffiller.com/en/features.htm
+- https://www.pdffiller.com/en/terms_of_services.htm (updated March 2, 2023)
+- https://www.pdffiller.com/en/contracting-entities (updated October 1, 2026)
+- https://www.pdffiller.com/en/security.htm
+- https://www.pdffiller.com/en/dpa
+- https://blog.pdffiller.com/pdffiller-free-trial/ (pdfFiller's own trial guide, dated August 7, 2026)
+- Affiliate link check: https://www.awin1.com/cread.php?awinmid=94003&awinaffid=2705696 answered 302 to pdffiller.com
