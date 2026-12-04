@@ -86,3 +86,13 @@ No programs approved, so no affiliate URLs exist yet. Superseded on 2026-10-29: 
 - Open: the Awin program terms for pdfFiller (brand bidding, coupon and wording rules) are not yet logged. The owner should read them before paid search.
 - Contradiction named, not resolved: the pricing FAQ promises full refunds "within 180 days of subscription cancellation", while the terms limit refund policies to first-time online self-service purchases. The profile states both and advises written confirmation.
 - Revisit: when four more PDF editors are researched, the category page goes live automatically; check the home page and navigation wording ("builders") then.
+
+## 2026-12-04 PDF editors category goes live with five profiles
+
+- Added Sejda, Xodo, iLovePDF and Foxit PDF Editor to reach the five-profile threshold, so `/best/pdf-editors`, the Categories menu entry, alternatives and the comparison tool now include PDF editors.
+- Picked by whether a US price could be verified from our location. Left out for now: Smallpdf (prices stayed as placeholders), Adobe Acrobat (the browser was refused), DocHub (blank pricing page), Nitro (euro prices only). Revisit with a US connection.
+- Foxit: plan cards showed PKR. Its FAQ states US list prices "as of July 2026", so only PDF Editor+ ($159.99 per user a year) is stored, with a `pricingGap` naming what is missing. No conversion.
+- Xodo: a limited-time 55% first-year discount on the Suite is stored as the intro price ($80.95 for year one) with the standard $179.88 renewal, which is exactly what the true cost model is for.
+- Sejda: the $5 Web Week Pass does not renew and has no monthly term, so it is described in the review and `pricingGap` instead of being a plan.
+- The fact `download_after_cancel` is relabeled "Files retrievable after you cancel": yes when files can be downloaded after canceling or when the vendor never holds them (Sejda, iLovePDF delete files within hours).
+- Home page: "Builders by category" and its tab list show builder categories only; PDF editors appear in the hero category links and the Categories menu.

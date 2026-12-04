@@ -3,18 +3,22 @@ name: PDF editors
 singular: PDF editor
 status: published
 # Not an AI builder category: its tools stay out of the Builder Finder and the home page builder lists.
-# The category page goes live only once five PDF editors are published (build-content.ts).
+# The category page goes live once five PDF editors are published (build-content.ts).
 builder: false
 order: 3
 centralQuestion: "Which online PDF editor covers editing, forms and signatures at a price you can keep paying?"
-intro: "Browser-based tools for editing, filling, converting and signing PDFs. We rank them on documented features, true cost including month-to-month prices, and what happens to your files when you cancel."
+intro: "Tools for editing, filling, converting and signing PDFs in the browser, on the desktop or on your phone. We rank them on documented features, true cost including month-to-month prices, and what happens to your files when you cancel."
 guide:
   - heading: "Put the annual and monthly prices side by side"
     body:
-      - "PDF editors often advertise a monthly price that only applies when you pay for a full year. pdfFiller's Basic plan costs $8 a month billed annually and $20 month-to-month. If you need an editor for a few weeks only, one monthly payment can still cost less than a year up front."
+      - "Most PDF editors advertise a monthly price that only applies when you pay for a full year. pdfFiller's Basic plan is $8 a month billed annually and $20 month-to-month; iLovePDF Premium is $4 and $7. If you need an editor for a few weeks only, a monthly plan or Sejda's $5 Week Pass, which does not renew, can cost less than a year up front."
+      - "Watch for first-year offers. On December 4, 2026, Xodo took 55% off the first year of its Document Suite for new annual subscribers; the second year renews at the standard $179.88."
   - heading: "Check which plan sends documents for signature"
     body:
-      - "Filling in a document yourself and sending it to other people for their signatures are different features. On pdfFiller, signature requests start on Premium, the most expensive individual plan."
+      - "Filling in a document yourself and sending it to other people for their signatures are different features. pdfFiller keeps signature requests for Premium and Foxit for PDF Editor+, while iLovePDF includes unlimited requests in Premium. On the pages we read, Sejda documents no signature requests at all."
+  - heading: "Read the refund and renewal rules before you pay"
+    body:
+      - "Refund rules differ more than prices. pdfFiller's pricing page states full refunds within 180 days, which its terms limit to first-time online purchases, Foxit refunds within 14 days minus a 5% fee, iLovePDF refunds only malfunctions it cannot fix, and Sejda and Xodo refund only where the law requires it. iLovePDF also needs you to cancel at least seven days before renewal."
   - heading: "Plan your exit before you upload"
     body:
-      - "Find out how long you can download your files after you cancel. pdfFiller's terms give you 30 days after the subscription ends to ask for access."
+      - "Some editors never keep your files: Sejda and iLovePDF delete them within hours of processing. Others store them in an account; pdfFiller and Xodo give you 30 days after the subscription ends to ask for a download."

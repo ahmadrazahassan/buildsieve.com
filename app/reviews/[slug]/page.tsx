@@ -277,7 +277,8 @@ export default async function ToolPage({ params }: PageProps<"/reviews/[slug]">)
                 {tool.output && <Row label="Output" value={outputLabel[tool.output]} />}
                 <Row label="Free plan" value={tool.freePlan ? "Yes" : "No"} />
                 <Row label="Free trial" value={tool.trialDays ? `${tool.trialDays} days` : "None stated"} />
-                <Row label="Refund window" value={tool.refundDays ? `${tool.refundDays} days` : "Unknown"} />
+                {/* 0 = the vendor states no general refund window (details in the review). */}
+                <Row label="Refund window" value={tool.refundDays === null ? "Unknown" : tool.refundDays === 0 ? "None" : `${tool.refundDays} days`} />
                 {tool.vendor.legalName && <Row label="Company" value={tool.vendor.legalName} />}
                 {tool.vendor.parent && <Row label="Parent" value={tool.vendor.parent} />}
                 <Row label="Last reviewed" value={formatDate(tool.lastReviewed)} />

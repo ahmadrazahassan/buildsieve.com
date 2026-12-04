@@ -42,9 +42,22 @@ const fact = (t: Tool, id: string): boolean | null => {
   return v !== "no";
 };
 
+// Two key facts per category next to "Free plan"; builders use the default pair.
+const keyFacts: Record<string, [id: string, label: string][]> = {
+  "pdf-editors": [
+    ["esignature_requests", "Signature requests"],
+    ["redaction", "Redaction"],
+  ],
+};
+const builderFacts: [string, string][] = [
+  ["custom_domain", "Custom domain"],
+  ["code_export", "Code export"],
+];
+
 export function ToolCard({ tool, category, rank }: { tool: Tool; category?: string; rank?: number }) {
   const score = getScore(tool, category);
   const cat = getCategory(category ?? tool.categories[0]);
+  const facts = keyFacts[category ?? tool.categories[0]] ?? builderFacts;
   return (
     <article className="relative flex h-full min-w-0 flex-col rounded-card border border-line bg-surface p-6 transition-colors hover:border-ink">
       <div className="flex items-start justify-between gap-4">
@@ -65,8 +78,9 @@ export function ToolCard({ tool, category, rank }: { tool: Tool; category?: stri
       <p className="mt-4 text-small text-muted">{tool.summary}</p>
       <ul className="mt-5 space-y-1.5">
         <KeyFact ok={tool.freePlan} label="Free plan" />
-        <KeyFact ok={fact(tool, "custom_domain")} label="Custom domain" />
-        <KeyFact ok={fact(tool, "code_export")} label="Code export" />
+        {facts.map(([id, label]) => (
+          <KeyFact key={id} ok={fact(tool, id)} label={label} />
+        ))}
       </ul>
       <div className="mt-auto border-t border-line pt-4">
         <FromPrice tool={tool} />

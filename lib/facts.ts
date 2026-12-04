@@ -59,7 +59,8 @@ export const factItems: Record<string, FactItem[]> = {
     { id: "mobile_apps", label: "iOS and Android apps", criterion: "core", group: "Access" },
     { id: "desktop_app", label: "Desktop app", criterion: "core", group: "Access" },
     { id: "cloud_integrations", label: "Cloud storage integrations", criterion: "portability", group: "Ownership and portability" },
-    { id: "download_after_cancel", label: "Download window after cancellation", criterion: "portability", group: "Ownership and portability" },
+    // Yes when files can be downloaded after you cancel, or when the vendor never holds them.
+    { id: "download_after_cancel", label: "Files retrievable after you cancel", criterion: "portability", group: "Ownership and portability" },
     { id: "human_support", label: "Human support channel", criterion: "trust", group: "Support and data protection" },
     { id: "dpa", label: "Data processing agreement (DPA)", criterion: "trust", group: "Support and data protection" },
     { id: "soc2", label: "SOC 2 Type II report", criterion: "trust", group: "Support and data protection" },

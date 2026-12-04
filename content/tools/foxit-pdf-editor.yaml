@@ -1,0 +1,203 @@
+slug: foxit-pdf-editor
+name: Foxit PDF Editor
+status: published
+verification: verified
+website: "https://www.foxit.com/pdf-editor/"
+logo:
+  file: "/logos/foxit-pdf-editor.png"
+  page: "https://www.foxit.com/pdf-editor/"
+  url: "https://www.foxit.com/assets/favicons/favicon180.png"
+  accessed: 2026-12-04
+vendor:
+  legalName: "Foxit Software Incorporated (copyright notice on foxit.com)"
+  status: active
+categories:
+  - pdf-editors
+summary: "Desktop, web and mobile PDF editor sold as an Acrobat alternative. PDF Editor+ lists at $159.99 per user a year in the US, with a 14-day free trial."
+build:
+  - documents
+audience:
+  - small-business
+  - agency
+  - freelancer
+technicalLevel: no-code
+freePlan: false
+trialDays: 14
+refundDays: 14
+pricingGap: "From our location, Foxit's plan cards showed prices in Pakistani rupees only. Foxit's own FAQ gives US list prices as of July 2026 for PDF Editor+ ($159.99 per user per year) and the perpetual license ($209.99), and says subscriptions start at $10.99 per user per month without naming the plan. The US price of the cheaper PDF Editor plan is not stated there, so only PDF Editor+ is listed below."
+centralQuestion: "Is Foxit PDF Editor a full Acrobat replacement for a team that wants to pay less per seat?"
+bestFor: "Office teams that want a desktop editor with redaction, comparison, OCR and forms, plus mobile apps and e-signatures on PDF Editor+, and IT teams that want central license management."
+notIdealFor: "Anyone who wants to see US prices for every plan before buying, since only PDF Editor+ has one on the pages we read, and anyone who might want a refund after 14 days."
+editorial: "Foxit PDF Editor, from Foxit Software Incorporated, is a desktop-first PDF editor for Windows and macOS with a web app, sold as a lower-cost alternative to Adobe Acrobat. PDF Editor covers editing, conversion, OCR, comparison, forms and redaction; PDF Editor+ adds mobile apps, AI Smart Redact and 150 e-signature envelopes a year at a US list price of $159.99 per user a year. Every Foxit account gets 300 AI credits a month. Refunds are possible within 14 days, minus a 5% handling fee."
+pros:
+  - "PDF Editor+ lists at $159.99 per user a year in the US, according to Foxit's FAQ."
+  - "Edits text and images, converts to and from Word, Excel and PowerPoint, runs OCR and compares two versions of a PDF."
+  - "Every Foxit account includes 300 AI credits a month for chat, summaries and translation."
+  - "PDF Editor+ includes iOS and Android apps and 150 e-signature envelopes a year."
+  - "The 14-day free trial needs no credit card, according to the FAQ."
+  - "A perpetual license is still sold, at $209.99 per user in the US."
+cons:
+  - "From outside the US the plan cards show local currency, and the FAQ gives a US price only for PDF Editor+."
+  - "Refunds are limited to 14 days and reduced by a 5% handling fee."
+  - "An annual plan billed monthly is a one-year commitment: after 14 days you owe the full year."
+  - "Signature requests and mobile apps need PDF Editor+; PDF Editor offers fill-and-sign only."
+  - "More AI use costs $49.99 a year for 2,000 credits a month."
+  - "The perpetual license leaves out the AI Assistant, Smart Redact, document management and cloud features."
+review:
+  - id: what-it-is
+    heading: "A desktop editor with a web app, pitched against Acrobat"
+    body:
+      - "Foxit PDF Editor edits text, images and pages, converts to and from Word, Excel and PowerPoint, creates, fills, signs and sends forms, turns scans into searchable PDFs with OCR, compares two versions of a PDF, redacts and protects documents with passwords. It runs on Windows and macOS with a web app, and PDF Editor+ adds iOS and Android."
+      - "Both subscription plans include Foxit DMS, a document management system with shared workspaces, version history, check-in and check-out locking and unlimited cloud storage, according to the product page. Listed integrations include Microsoft 365, SharePoint, Google Drive, Box, OneDrive, Dropbox and Salesforce."
+      - "Foxit positions the product as an Acrobat alternative and claims a 44% lower cost per license than Acrobat Pro for Teams, based on its own reading of US list prices as of July 2026. That is Foxit's comparison, not ours."
+    sources:
+      - title: "Foxit PDF Editor"
+        url: "https://www.foxit.com/pdf-editor/"
+        accessed: 2026-12-04
+  - id: price
+    heading: "US prices, as Foxit states them"
+    body:
+      - "From our location the pricing cards showed Pakistani rupees, and we do not convert currencies. Foxit's FAQ, which says it reflects published US list rates as of July 2026, gives these US prices: PDF Editor+ at $159.99 per user per year, the perpetual license at $209.99 per user, and subscriptions starting at $10.99 per user per month, without saying which plan or billing option that is."
+      - "The page offers three billing options: an annual plan paid in full, an annual plan billed monthly and a monthly plan. Extra AI capacity costs $49.99 a year for 2,000 credits a month. Organizations buying 30 or more licenses get volume pricing through sales."
+      - "If you are in the US, check the cheaper PDF Editor plan on the page yourself; we could not verify its US price."
+    sources:
+      - title: "Foxit PDF Editor (pricing and FAQ)"
+        url: "https://www.foxit.com/pdf-editor/"
+        accessed: 2026-12-04
+  - id: plans
+    heading: "PDF Editor or PDF Editor+"
+    body:
+      - "Foxit's FAQ table puts the difference plainly. Both plans include editing, conversion, OCR, forms, comparison, Foxit DMS and the AI Assistant for summaries, translation and extraction. PDF Editor+ adds the iOS and Android apps, AI Smart Redact, which detects sensitive personal data and removes it, and Foxit eSign with 150 envelopes a year. On PDF Editor, eSign is fill-and-sign only."
+      - "The perpetual license, Foxit PDF Editor 14, is a one-time purchase for Windows or macOS with editing, conversion, OCR, forms and security. It does not include the AI Assistant, Smart Redact, document management or cloud features."
+      - "An office manager who sends contracts out for signature needs PDF Editor+. Someone who edits and converts documents at a desk can look at PDF Editor or the perpetual license."
+    sources:
+      - title: "Foxit PDF Editor (pricing and FAQ)"
+        url: "https://www.foxit.com/pdf-editor/"
+        accessed: 2026-12-04
+  - id: ai
+    heading: "AI credits and what they cover"
+    body:
+      - "Every Foxit account includes 300 AI credits a month, even the free PDF Reader, according to the product page. The AI Assistant answers questions about the open document, summarizes long reports, builds a clickable outline, walks you through dense passages and generates images to insert."
+      - "Foxit does not say on the page how many credits a summary or a question uses. If you rely on AI daily, budget for the $49.99 yearly tier with 2,000 credits a month, and check AI answers against the document before you act on them."
+    sources:
+      - title: "Foxit PDF Editor"
+        url: "https://www.foxit.com/pdf-editor/"
+        accessed: 2026-12-04
+  - id: trial-refunds
+    heading: "Trial and refunds"
+    body:
+      - "Foxit's FAQ lists a 14-day free trial with no credit card."
+      - "The refund policy allows a refund if you cancel a monthly plan or a prepaid annual plan within 14 days of the first purchase, and returns of non-subscription products within 14 days of receipt. Any refund is the purchase price minus a 5% handling fee for order processing and bank charges. An annual plan paid monthly is an annual agreement: cancel after 14 days and you still owe the full year."
+      - "Beyond that, Foxit may refund at its discretion if it cannot fix a substantial issue where the product does not match its documentation."
+    sources:
+      - title: "Foxit PDF Editor (FAQ)"
+        url: "https://www.foxit.com/pdf-editor/"
+        accessed: 2026-12-04
+      - title: "Foxit Software Refund Policy"
+        url: "https://www.foxit.com/support/refund-policy/"
+        accessed: 2026-12-04
+  - id: security
+    heading: "Security and compliance statements"
+    body:
+      - "Foxit's FAQ says PDF Editor meets SOC 2 Type 2, HIPAA, GDPR, Section 508 and ADA, TAA and 21 CFR Part 11 requirements, supports single sign-on through OAuth 2.0 and Microsoft Entra ID, encrypts documents with AES-256 and offers central policy management through the Foxit Admin Console. The product page links to a trust center."
+      - "We found no data processing agreement or statement on what happens to files in Foxit's cloud after you cancel on the pages we read. Desktop users keep their files locally either way."
+    sources:
+      - title: "Foxit PDF Editor (FAQ)"
+        url: "https://www.foxit.com/pdf-editor/"
+        accessed: 2026-12-04
+facts:
+  ai_summary:
+    value: "yes"
+    note: "AI Assistant with 300 free credits a month on every Foxit account."
+    source: "https://www.foxit.com/pdf-editor/"
+    accessed: 2026-12-04
+  ai_ask_document:
+    value: "yes"
+    note: "AI Chat answers questions from the document's content."
+    source: "https://www.foxit.com/pdf-editor/"
+    accessed: 2026-12-04
+  ai_field_detection:
+    value: unknown
+  edit_existing_text:
+    value: "yes"
+    note: "Edit text, images and pages."
+    source: "https://www.foxit.com/pdf-editor/"
+    accessed: 2026-12-04
+  ocr:
+    value: "yes"
+    source: "https://www.foxit.com/pdf-editor/"
+    accessed: 2026-12-04
+  convert_office:
+    value: "yes"
+    note: "To and from Word, Excel and PowerPoint."
+    source: "https://www.foxit.com/pdf-editor/"
+    accessed: 2026-12-04
+  redaction:
+    value: "yes"
+    note: "Redaction on both plans; AI Smart Redact removes detected personal data on PDF Editor+."
+    source: "https://www.foxit.com/pdf-editor/"
+    accessed: 2026-12-04
+  compare_documents:
+    value: "yes"
+    note: "Compare two PDF versions."
+    source: "https://www.foxit.com/pdf-editor/"
+    accessed: 2026-12-04
+  fillable_forms:
+    value: "yes"
+    note: "Create, fill, sign and send forms."
+    source: "https://www.foxit.com/pdf-editor/"
+    accessed: 2026-12-04
+  esignature_requests:
+    value: "yes"
+    note: "PDF Editor+ only: Foxit eSign with 150 envelopes a year."
+    source: "https://www.foxit.com/pdf-editor/"
+    accessed: 2026-12-04
+  mobile_apps:
+    value: "yes"
+    note: "PDF Editor+ only."
+    source: "https://www.foxit.com/pdf-editor/"
+    accessed: 2026-12-04
+  desktop_app:
+    value: "yes"
+    note: "Windows and macOS."
+    source: "https://www.foxit.com/pdf-editor/"
+    accessed: 2026-12-04
+  cloud_integrations:
+    value: "yes"
+    note: "Microsoft 365, SharePoint, Google Drive, Box, OneDrive, Dropbox and Salesforce."
+    source: "https://www.foxit.com/pdf-editor/"
+    accessed: 2026-12-04
+  download_after_cancel:
+    value: unknown
+  human_support:
+    value: "yes"
+    note: "Phone line on the refund policy page for any question; sales line on the product page."
+    source: "https://www.foxit.com/support/refund-policy/"
+    accessed: 2026-12-04
+  dpa:
+    value: unknown
+  soc2:
+    value: "yes"
+    note: "SOC 2 Type 2, per the product page FAQ."
+    source: "https://www.foxit.com/pdf-editor/"
+    accessed: 2026-12-04
+plans:
+  - name: PDF Editor+ (annual)
+    billing: yearly
+    termMonths: 12
+    introCents: 1333
+    renewalCents: 1333
+    upfrontCents: 15999
+    currencyShown: "USD (Foxit's FAQ, US list rates as of July 2026; the plan cards showed PKR from our location)"
+    perSeat: true
+    limits:
+      - "Windows, macOS, web, iOS and Android"
+      - "Foxit eSign with 150 envelopes a year"
+      - "AI Smart Redact"
+      - "300 AI credits a month"
+      - "Foxit DMS document management"
+    note: "$159.99 per user per year as stated in Foxit's FAQ. Refundable within 14 days minus a 5% handling fee."
+    source: "https://www.foxit.com/pdf-editor/"
+    accessed: 2026-12-04
+published: 2026-12-04
+lastReviewed: 2026-12-04

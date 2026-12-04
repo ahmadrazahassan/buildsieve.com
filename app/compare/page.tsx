@@ -8,7 +8,7 @@ import { routes } from "@/lib/routes";
 
 export const metadata: Metadata = {
   title: "Compare AI builders side by side",
-  description: "Compare two or three AI website or app builders on sourced facts, true cost and Research Score, with a differences-only view.",
+  description: "Compare two or three AI builders or PDF editors on sourced facts, true cost and Research Score, with a differences-only view.",
   alternates: { canonical: routes.compareTool() },
 };
 
@@ -23,7 +23,7 @@ export default function ComparePage() {
   return (
     <div className="container-site py-8">
       <Breadcrumbs items={[{ name: "Compare", href: routes.compareTool() }]} />
-      <h1 className="mt-8 font-display text-h1 font-medium">Compare any two or three builders</h1>
+      <h1 className="mt-8 font-display text-h1 font-medium">Compare any two or three tools</h1>
       <p className="mt-4 max-w-2xl text-body text-muted">
         Pick tools to see sourced facts, true cost and scores side by side. Your selection is saved in the URL, so you
         can share it.

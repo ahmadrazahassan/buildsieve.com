@@ -4,7 +4,8 @@ import { Breadcrumbs } from "@/components/blocks";
 import { Promo } from "@/components/promo";
 import { ToolCard } from "@/components/tool-card";
 import { ButtonLink } from "@/components/ui";
-import { getAlternatives, getListedTools, getTool, mainCategory } from "@/lib/content";
+import { getAlternatives, getListedTools, getTool, isBuilder, mainCategory } from "@/lib/content";
+import { lowerFirst } from "@/lib/format";
 import { routes } from "@/lib/routes";
 
 // Only tools in a live category have alternatives; proxy.ts returns 404 for the others.
@@ -41,7 +42,7 @@ export default async function AlternativesPage({ params }: PageProps<"/reviews/[
       />
       <h1 className="mt-8 font-display text-h1 font-medium">Alternatives to {tool.name}</h1>
       <p className="mt-4 max-w-2xl text-muted">
-        Other {category?.name.toLowerCase()} we cover, ordered by Research Score. {tool.name} is not ideal for:{" "}
+        Other {category ? lowerFirst(category.name) : ""} we cover, ordered by Research Score. {tool.name} is not ideal for:{" "}
         {tool.notIdealFor}
       </p>
       <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -53,7 +54,7 @@ export default async function AlternativesPage({ params }: PageProps<"/reviews/[
         <ButtonLink href={routes.compareTool([tool.slug, ...alts.slice(0, 2).map((a) => a.slug)])}>Compare side by side</ButtonLink>
       </div>
     </div>
-    {tool.slug !== "base44" && <Promo ad={ad} from="alternatives" pos={1} className="mb-16" />}
+    {isBuilder(tool) && tool.slug !== "base44" && <Promo ad={ad} from="alternatives" pos={1} className="mb-16" />}
     </>
   );
 }

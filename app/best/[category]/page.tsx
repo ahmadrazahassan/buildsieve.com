@@ -12,6 +12,7 @@ import { ButtonLink, Panel } from "@/components/ui";
 import { getCategories, getCategory, getComparisons, getGuides, scoreValue, toolsInCategory } from "@/lib/content";
 import { cheapestPaidPlan } from "@/lib/cost";
 import { criteria } from "@/lib/facts";
+import { lowerFirst } from "@/lib/format";
 import { routes } from "@/lib/routes";
 import type { Tool } from "@/lib/schema";
 import { siteConfig } from "@/site.config";
@@ -25,7 +26,7 @@ export async function generateMetadata({ params }: PageProps<"/best/[category]">
   if (!c) return {};
   return {
     title: `Best ${c.name}, ranked by Research Score`,
-    description: `${toolsInCategory(c.slug).length} ${c.name.toLowerCase()} ranked on sourced facts and true cost, including renewal prices.`.slice(0, 155),
+    description: `${toolsInCategory(c.slug).length} ${lowerFirst(c.name)} ranked on sourced facts and true cost, including renewal prices.`.slice(0, 155),
     alternates: { canonical: routes.category(c.slug) },
   };
 }
@@ -55,6 +56,7 @@ export default async function CategoryPage({ params }: PageProps<"/best/[categor
   });
   const builds = [...new Set(tools.flatMap((t) => t.build))];
   const isApps = c.slug === "ai-app-builders";
+  const related = getComparisons().filter((x) => x.tools.some((s) => tools.some((t) => t.slug === s)));
 
   return (
     <>
@@ -75,7 +77,7 @@ export default async function CategoryPage({ params }: PageProps<"/best/[categor
         <Breadcrumbs items={[{ name: "Categories", href: routes.categories() }, { name: c.name, href: routes.category(c.slug) }]} />
         <header className="mt-8 grid gap-8 pb-10 md:grid-cols-12 md:items-end">
           <div className="min-w-0 md:col-span-8">
-            <h1 className="rise font-display text-h1 font-medium">Best {c.name.toLowerCase()}</h1>
+            <h1 className="rise font-display text-h1 font-medium">Best {lowerFirst(c.name)}</h1>
             <p className="mt-6 max-w-2xl text-body text-muted">{c.intro}</p>
           </div>
           <div className="hidden md:col-span-4 md:block">
@@ -86,23 +88,24 @@ export default async function CategoryPage({ params }: PageProps<"/best/[categor
           <h2 className="font-medium">How this list is ranked</h2>
           <p className="mt-2 text-small text-muted">
             Default order is the {siteConfig.scoreName}:{" "}
-            {criteria.map((k) => `${k.label.toLowerCase()} ${Math.round(k.weight * 100)}%`).join(", ")}. Each tool is
-            scored against the fact list for {c.name.toLowerCase()}. Affiliate relationships never change the order.{" "}
+            {criteria.map((k) => `${lowerFirst(k.label)} ${Math.round(k.weight * 100)}%`).join(", ")}. Each tool is
+            scored against the fact list for {lowerFirst(c.name)}. Affiliate relationships never change the order.{" "}
             <Link href={routes.methodology()} className="underline underline-offset-2">
               Methodology
             </Link>
           </p>
         </div>
         <AffiliateNote className="mt-6" />
-        <Promo ad={isApps ? "apps" : "websites"} from="category" pos={1} layout="strip" className="mt-6" />
+        {/* Base44 builder banners only on builder categories. */}
+        {c.builder && <Promo ad={isApps ? "apps" : "websites"} from="category" pos={1} layout="strip" className="mt-6" />}
         <div className="mt-8">
           <Suspense fallback={<StaticList tools={tools} category={c.slug} />}>
-            <CategoryList items={items} builds={builds} />
+            <CategoryList items={items} builds={builds} builderFilters={c.builder} />
           </Suspense>
         </div>
       </div>
 
-      <Promo ad={isApps ? "competitors" : "websites"} from="category" pos={2} className="mt-16" />
+      {c.builder && <Promo ad={isApps ? "competitors" : "websites"} from="category" pos={2} className="mt-16" />}
 
       <Panel tone="surface" className="mt-16" aria-labelledby="buying-guide">
         <div className="grid gap-10 md:grid-cols-12">
@@ -121,8 +124,8 @@ export default async function CategoryPage({ params }: PageProps<"/best/[categor
               </section>
             ))}
             <div className="flex flex-wrap gap-3">
-              <ButtonLink href={routes.finder()}>Find your builder</ButtonLink>
-              <ButtonLink href={routes.compareTool()} variant="outline">
+              {c.builder && <ButtonLink href={routes.finder()}>Find your builder</ButtonLink>}
+              <ButtonLink href={routes.compareTool()} variant={c.builder ? "outline" : "dark"}>
                 Compare tools
               </ButtonLink>
             </div>
@@ -131,20 +134,20 @@ export default async function CategoryPage({ params }: PageProps<"/best/[categor
       </Panel>
 
       <section className="container-site mt-16 grid gap-10 md:grid-cols-2">
-        <div>
-          <h2 className="font-display text-h3 font-medium">Related comparisons</h2>
-          <ul className="mt-4 divide-y divide-line border-y border-line">
-            {getComparisons()
-              .filter((x) => x.tools.some((s) => tools.some((t) => t.slug === s)))
-              .map((x) => (
+        {related.length > 0 && (
+          <div>
+            <h2 className="font-display text-h3 font-medium">Related comparisons</h2>
+            <ul className="mt-4 divide-y divide-line border-y border-line">
+              {related.map((x) => (
                 <li key={x.slug}>
                   <Link href={routes.comparison(x.slug)} className="block py-3 hover:text-primary">
                     {x.title}
                   </Link>
                 </li>
               ))}
-          </ul>
-        </div>
+            </ul>
+          </div>
+        )}
         <div>
           <h2 className="font-display text-h3 font-medium">Guides</h2>
           <ul className="mt-4 divide-y divide-line border-y border-line">

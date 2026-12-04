@@ -165,14 +165,25 @@ export function TrueCost({ plan }: { plan: Plan }) {
         </span>
       </div>
       <dl className="tabular mt-5 grid grid-cols-2 gap-x-6 gap-y-4 text-small">
-        <div>
+        {/* "/mo" in body size so prices like $10.99/mo fit two columns at narrow card widths. */}
+        <div className="min-w-0">
           <dt className="text-muted">{intro ? "Intro price" : "Price"}</dt>
-          <dd className="font-display text-[1.75rem] font-medium leading-tight">{formatCents(plan.introCents)}/mo</dd>
+          <dd className="font-display text-[1.5rem] font-medium leading-tight">
+            {formatCents(plan.introCents)}
+            <span className="text-small font-normal text-muted">/mo</span>
+          </dd>
         </div>
-        <div>
+        <div className="min-w-0">
           <dt className="text-muted">Renewal price</dt>
-          <dd className="font-display text-[1.75rem] font-medium leading-tight">
-            {plan.renewalCents === null ? "No change" : `${formatCents(plan.renewalCents)}/mo`}
+          <dd className="font-display text-[1.5rem] font-medium leading-tight">
+            {plan.renewalCents === null ? (
+              "No change"
+            ) : (
+              <>
+                {formatCents(plan.renewalCents)}
+                <span className="text-small font-normal text-muted">/mo</span>
+              </>
+            )}
           </dd>
         </div>
         <div>

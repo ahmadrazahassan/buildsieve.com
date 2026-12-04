@@ -68,7 +68,8 @@ function Chip({ on, onClick, children }: { on: boolean; onClick: () => void; chi
 
 const select = "min-h-11 border border-line bg-surface px-3 text-small";
 
-export function CategoryList({ items, builds }: { items: ListItem[]; builds: string[] }) {
+/** builderFilters: false hides the builder-only filters (what you build, technical level, code export, domain, store). */
+export function CategoryList({ items, builds, builderFilters = true }: { items: ListItem[]; builds: string[]; builderFilters?: boolean }) {
   const [q, setQ] = useQueryStates(parsers, { history: "replace", scroll: false });
 
   const filtered = items
@@ -92,26 +93,30 @@ export function CategoryList({ items, builds }: { items: ListItem[]; builds: str
     <div>
       <div className="flex flex-col gap-4 border-y border-line py-5" role="group" aria-label="Filters">
         <div className="flex flex-wrap gap-3">
-          <label className="flex flex-col gap-1 text-small">
-            <span className="text-muted">What you build</span>
-            <select className={select} value={q.build} onChange={(e) => setQ({ build: e.target.value || null })}>
-              <option value="">Anything</option>
-              {builds.map((b) => (
-                <option key={b} value={b}>
-                  {buildLabels[b] ?? b}
-                </option>
-              ))}
-            </select>
-          </label>
-          <label className="flex flex-col gap-1 text-small">
-            <span className="text-muted">Technical level</span>
-            <select className={select} value={q.level} onChange={(e) => setQ({ level: e.target.value || null })}>
-              <option value="">Any</option>
-              <option value="no-code">No code</option>
-              <option value="low-code">Low code</option>
-              <option value="code-first">Code first</option>
-            </select>
-          </label>
+          {builderFilters && (
+            <>
+              <label className="flex flex-col gap-1 text-small">
+                <span className="text-muted">What you build</span>
+                <select className={select} value={q.build} onChange={(e) => setQ({ build: e.target.value || null })}>
+                  <option value="">Anything</option>
+                  {builds.map((b) => (
+                    <option key={b} value={b}>
+                      {buildLabels[b] ?? b}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <label className="flex flex-col gap-1 text-small">
+                <span className="text-muted">Technical level</span>
+                <select className={select} value={q.level} onChange={(e) => setQ({ level: e.target.value || null })}>
+                  <option value="">Any</option>
+                  <option value="no-code">No code</option>
+                  <option value="low-code">Low code</option>
+                  <option value="code-first">Code first</option>
+                </select>
+              </label>
+            </>
+          )}
           <label className="flex flex-col gap-1 text-small">
             <span className="text-muted">Renewal price up to</span>
             <select className={select} value={q.max} onChange={(e) => setQ({ max: e.target.value || null })}>
@@ -134,9 +139,13 @@ export function CategoryList({ items, builds }: { items: ListItem[]; builds: str
         <div className="flex flex-wrap gap-2">
           <Chip on={q.free} onClick={() => setQ({ free: !q.free || null })}>Free plan</Chip>
           <Chip on={q.trial} onClick={() => setQ({ trial: !q.trial || null })}>Free trial</Chip>
-          <Chip on={q.export} onClick={() => setQ({ export: !q.export || null })}>Code export documented</Chip>
-          <Chip on={q.domain} onClick={() => setQ({ domain: !q.domain || null })}>Custom domain</Chip>
-          <Chip on={q.store} onClick={() => setQ({ store: !q.store || null })}>Online store</Chip>
+          {builderFilters && (
+            <>
+              <Chip on={q.export} onClick={() => setQ({ export: !q.export || null })}>Code export documented</Chip>
+              <Chip on={q.domain} onClick={() => setQ({ domain: !q.domain || null })}>Custom domain</Chip>
+              <Chip on={q.store} onClick={() => setQ({ store: !q.store || null })}>Online store</Chip>
+            </>
+          )}
           {active && (
             <button
               type="button"

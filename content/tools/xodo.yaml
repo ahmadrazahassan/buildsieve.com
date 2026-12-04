@@ -1,0 +1,268 @@
+slug: xodo
+name: Xodo
+status: published
+verification: verified
+website: "https://xodo.com"
+logo:
+  file: "/logos/xodo.png"
+  page: "https://xodo.com"
+  url: "https://cdn.xodo.com/21.46.0/public/favicon/favicon-xodo-96.png"
+  accessed: 2026-12-04
+vendor:
+  legalName: "Apryse Software Inc. (per the Xodo Terms of Use)"
+  status: active
+categories:
+  - pdf-editors
+summary: "PDF editor for web, desktop and mobile from Apryse. Xodo Web costs $7.99 a month billed annually; a free tier allows one action a day."
+build:
+  - documents
+audience:
+  - small-business
+  - freelancer
+  - student
+  - developer
+technicalLevel: no-code
+freePlan: true
+freePlanLimits: "One free action a day with limited access to Xodo Web tools, and 1 GB of Xodo Drive storage."
+trialDays: 3
+refundDays: 0
+centralQuestion: "Which Xodo plan fits you, and is the first-year Suite discount worth taking?"
+bestFor: "People who want web, desktop and mobile PDF tools under one subscription, including Linux users, and who are happy to pay annually."
+notIdealFor: "Anyone who wants a refund if it does not work out, since Xodo offers none, and anyone who needs signature requests inside the same subscription, which run through the separate Xodo Sign product."
+editorial: "Xodo is Apryse's PDF editor, sold as Xodo Web, Xodo PDF Studio for desktop (Windows, macOS and Linux) and the Xodo Document Suite, which bundles both with the mobile apps and the AskPDF AI tool. Billed annually the plans cost $7.99, $9.99 and $14.99 a month, and a limited-time offer takes 55% off the Suite's first year. There are no refunds, so use the free daily action or the 3-day trial first."
+pros:
+  - "Xodo Web costs $7.99 a month billed annually, $95.88 for the year."
+  - "The Document Suite covers the web, desktop apps for Windows, macOS and Linux, and iOS and Android apps in one subscription."
+  - "Compare, OCR, redaction and conversion to and from Word, Excel and PowerPoint appear in the plan comparison."
+  - "A free tier allows one action a day without paying."
+  - "Most tools process files on your device, and uploads are deleted after one hour, according to the pricing page."
+  - "PDF Studio Desktop is also sold as a perpetual license for up to two devices."
+cons:
+  - "No refunds except where the law requires them."
+  - "The Suite's $80.95 first year is a limited-time offer; it renews at the standard $179.88 a year."
+  - "The 3-day trial requires a payment method."
+  - "AskPDF, the AI question tool, is checked only for the Document Suite in the plan comparison."
+  - "Month-to-month prices are $10.99 for Web, $19.99 for Desktop and $24.99 for the Suite."
+  - "After a Xodo Web subscription ends, you drop to one action a day and 1 GB of Xodo Drive storage."
+review:
+  - id: products
+    heading: "Three products and a bundle"
+    body:
+      - "Xodo comes in three parts. Xodo Web has more than 40 online tools and needs no install. Xodo PDF Studio Desktop has more than 60 tools, works offline and runs on Windows, macOS and Linux. The Xodo mobile apps edit, annotate, sign and share documents on Android and iOS. Xodo Document Suite bundles all three under one subscription."
+      - "PDF Studio Desktop is also sold as a perpetual license, which the FAQ says includes 12 months of free version upgrades and covers up to two devices."
+      - "Xodo is operated by Apryse Software Inc., according to its terms, and the site describes it as powered by Apryse's document processing technology."
+    sources:
+      - title: "Xodo plans and pricing"
+        url: "https://xodo.com/pricing"
+        accessed: 2026-12-04
+      - title: "Xodo (for Web) Terms of Use (last modified July 17, 2025)"
+        url: "https://xodo.com/legal"
+        accessed: 2026-12-04
+  - id: price
+    heading: "Annual prices, the first-year offer and what it renews at"
+    body:
+      - "Billed annually, Xodo Web costs $7.99 a month ($95.88 a year), PDF Studio Desktop $9.99 ($119.88) and the Document Suite $14.99 ($179.88). On December 4, 2026, the Suite card showed an extra 55% off for new annual subscriptions, bringing the first year to $80.95, or $6.75 a month. The footnote says the discount applies to the first annual bill only, for a limited time, and a popup on the page called it a holiday sale."
+      - "That means the Suite costs $80.95 in year one and $179.88 in each year after, so $440.71 over three years at today's prices. Month-to-month, the plans cost $10.99, $19.99 and $24.99; a year of the Suite on monthly billing comes to $299.88."
+      - "The page describes the yearly saving in several ways, from up to 50% off on the toggle to 40% off the Suite in the FAQ. We stored the card prices. Teams get extra discounts per seat, from 5% for two to five seats on Web and the Suite."
+      - "The cards show a dollar sign and no currency code; the page's own text labels the currency USD."
+    sources:
+      - title: "Xodo plans and pricing"
+        url: "https://xodo.com/pricing"
+        accessed: 2026-12-04
+  - id: features
+    heading: "What the plans include"
+    body:
+      - "The plan comparison lists editing, compression, annotation and redaction, merging and splitting, OCR, comparing two PDFs side by side, editing DOCX files without Microsoft Word, AI summaries, passwords and document sanitizing, and task automation. Conversion runs both ways for Word, Excel and PowerPoint, plus images, HTML, PDF/A and CAD drawings."
+      - "AskPDF, which answers questions about a document, is checked only for the Document Suite, and the Suite card is the one that includes the mobile apps. If you want AI questions or mobile access, the cheaper single-product plans are not enough."
+      - "For storage, Xodo has its own Xodo Drive plus Google Drive, Dropbox and OneDrive integrations. For signatures, the comparison lists Sign PDF and an integration with Xodo Sign, which Xodo's menu presents as a separate product, so check whether sending documents for signature costs extra."
+    sources:
+      - title: "Xodo plans and pricing"
+        url: "https://xodo.com/pricing"
+        accessed: 2026-12-04
+      - title: "Xodo PDF editor"
+        url: "https://xodo.com/edit-pdf"
+        accessed: 2026-12-04
+  - id: trial-refunds
+    heading: "Trial, refunds and canceling"
+    body:
+      - "Everyone gets one free action a day with limited access to Xodo Web tools. For more, Xodo offers a 3-day free trial that requires a valid payment method; you can cancel during the trial."
+      - "Xodo does not offer refunds. The FAQ says so plainly, and the terms allow exceptions only where the law requires them or where Xodo has told you otherwise. Subscriptions renew automatically until you cancel from the Subscription menu under your profile, and you keep paid features until the end of the period."
+      - "When a Xodo Web subscription ends, you return to the free tier: one action a day, no premium tools and Xodo Drive capped at 1 GB. The terms add that if you ask within 30 days after your account is terminated, Apryse will make your files available for download in their native format; after that it may delete them."
+    sources:
+      - title: "Xodo plans and pricing (FAQ)"
+        url: "https://xodo.com/pricing"
+        accessed: 2026-12-04
+      - title: "Xodo (for Web) Terms of Use (last modified July 17, 2025)"
+        url: "https://xodo.com/legal"
+        accessed: 2026-12-04
+  - id: terms-privacy
+    heading: "Terms and data handling"
+    body:
+      - "Free use is for personal needs. Paid Xodo Web, PDF Studio and Suite accounts may also be used for internal business needs, but charging other people to convert their documents through Xodo is not allowed. The desktop and mobile apps have their own terms in the app stores. California law governs the web terms, last modified July 17, 2025."
+      - "The pricing page says most tools process files on your device, and files that must be uploaded are deleted permanently after one hour. The terms describe encryption in storage and in transit, logical separation from other customers' data, and no staff access to your files except for support, legal requests or at your request. A data processing agreement is linked in the site footer. We found no SOC 2 statement on the pages we read."
+    sources:
+      - title: "Xodo (for Web) Terms of Use (last modified July 17, 2025)"
+        url: "https://xodo.com/legal"
+        accessed: 2026-12-04
+      - title: "Xodo plans and pricing"
+        url: "https://xodo.com/pricing"
+        accessed: 2026-12-04
+      - title: "Xodo Data Processing Agreement"
+        url: "https://xodo.com/data-processing-agreement"
+        accessed: 2026-12-04
+facts:
+  ai_summary:
+    value: "yes"
+    note: "Summarize PDFs using AI, listed among the top features."
+    source: "https://xodo.com/pricing"
+    accessed: 2026-12-04
+  ai_ask_document:
+    value: "yes"
+    note: "AskPDF, checked for Xodo Document Suite in the plan comparison."
+    source: "https://xodo.com/pricing"
+    accessed: 2026-12-04
+  ai_field_detection:
+    value: unknown
+  edit_existing_text:
+    value: "yes"
+    note: "Edit text directly in the PDF."
+    source: "https://xodo.com/edit-pdf"
+    accessed: 2026-12-04
+  ocr:
+    value: "yes"
+    source: "https://xodo.com/pricing"
+    accessed: 2026-12-04
+  convert_office:
+    value: "yes"
+    note: "To and from Word, Excel and PowerPoint."
+    source: "https://xodo.com/pricing"
+    accessed: 2026-12-04
+  redaction:
+    value: "yes"
+    note: "Redact is listed in the plan comparison; the editor page says it securely redacts sensitive information."
+    source: "https://xodo.com/edit-pdf"
+    accessed: 2026-12-04
+  compare_documents:
+    value: "yes"
+    note: "Compare two PDFs side by side."
+    source: "https://xodo.com/pricing"
+    accessed: 2026-12-04
+  fillable_forms:
+    value: unknown
+  esignature_requests:
+    value: partly
+    note: "Through the Xodo Sign integration listed in the plan comparison; Xodo Sign is a separate Xodo product."
+    source: "https://xodo.com/pricing"
+    accessed: 2026-12-04
+  mobile_apps:
+    value: "yes"
+    note: "iOS and Android, included in Xodo Document Suite."
+    source: "https://xodo.com/pricing"
+    accessed: 2026-12-04
+  desktop_app:
+    value: "yes"
+    note: "Xodo PDF Studio for Windows, macOS and Linux."
+    source: "https://xodo.com/pricing"
+    accessed: 2026-12-04
+  cloud_integrations:
+    value: "yes"
+    note: "Xodo Drive plus Google Drive, Dropbox and OneDrive integrations."
+    source: "https://xodo.com/pricing"
+    accessed: 2026-12-04
+  download_after_cancel:
+    value: "yes"
+    note: "On request within 30 days after termination, in native format; after that files may be deleted."
+    source: "https://xodo.com/legal"
+    accessed: 2026-12-04
+  human_support:
+    value: "yes"
+    note: "Basic support on Web and Desktop, priority support on the Suite."
+    source: "https://xodo.com/pricing"
+    accessed: 2026-12-04
+  dpa:
+    value: "yes"
+    note: "Linked in the site footer."
+    source: "https://xodo.com/data-processing-agreement"
+    accessed: 2026-12-04
+  soc2:
+    value: unknown
+plans:
+  - name: Xodo Web (annual)
+    billing: yearly
+    termMonths: 12
+    introCents: 799
+    renewalCents: 799
+    upfrontCents: 9588
+    currencyShown: "$ (no currency code on the cards; the page's text labels it USD)"
+    perSeat: false
+    limits:
+      - "40+ online tools with unlimited use"
+      - "Basic support"
+    note: "Billed $95.88 a year. Renews automatically until canceled (Terms of Use, section 9)."
+    source: "https://xodo.com/pricing"
+    accessed: 2026-12-04
+  - name: Xodo PDF Studio Desktop (annual)
+    billing: yearly
+    termMonths: 12
+    introCents: 999
+    renewalCents: 999
+    upfrontCents: 11988
+    currencyShown: "$ (no currency code on the cards; the page's text labels it USD)"
+    perSeat: false
+    limits:
+      - "60+ tools, works offline"
+      - "Windows, macOS and Linux"
+      - "Basic support"
+    note: "Billed $119.88 a year. A perpetual license is also offered."
+    source: "https://xodo.com/pricing"
+    accessed: 2026-12-04
+  - name: Xodo Document Suite (annual)
+    billing: yearly
+    termMonths: 12
+    introCents: 675
+    renewalCents: 1499
+    upfrontCents: 8095
+    currencyShown: "$ (no currency code on the cards; the page's text labels it USD)"
+    perSeat: false
+    limits:
+      - "Xodo Web, PDF Studio Desktop and the mobile apps"
+      - "AskPDF AI tool"
+      - "Priority support"
+    note: "First annual bill $80.95 under a limited-time 55% offer for new annual subscriptions, seen December 4, 2026. Renews at the standard $179.88 a year."
+    source: "https://xodo.com/pricing"
+    accessed: 2026-12-04
+  - name: Xodo Web (monthly)
+    billing: monthly
+    termMonths: 1
+    introCents: 1099
+    renewalCents: 1099
+    currencyShown: "$ (no currency code on the cards; the page's text labels it USD)"
+    perSeat: false
+    limits:
+      - "Same features as Xodo Web (annual)"
+    source: "https://xodo.com/pricing"
+    accessed: 2026-12-04
+  - name: Xodo PDF Studio Desktop (monthly)
+    billing: monthly
+    termMonths: 1
+    introCents: 1999
+    renewalCents: 1999
+    currencyShown: "$ (no currency code on the cards; the page's text labels it USD)"
+    perSeat: false
+    limits:
+      - "Same features as Xodo PDF Studio Desktop (annual)"
+    source: "https://xodo.com/pricing"
+    accessed: 2026-12-04
+  - name: Xodo Document Suite (monthly)
+    billing: monthly
+    termMonths: 1
+    introCents: 2499
+    renewalCents: 2499
+    currencyShown: "$ (no currency code on the cards; the page's text labels it USD)"
+    perSeat: false
+    limits:
+      - "Same features as Xodo Document Suite (annual)"
+    source: "https://xodo.com/pricing"
+    accessed: 2026-12-04
+published: 2026-12-04
+lastReviewed: 2026-12-04

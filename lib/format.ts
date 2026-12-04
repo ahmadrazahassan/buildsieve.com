@@ -31,6 +31,11 @@ export function pluralize(n: number, one: string, many: string): string {
   return `${n} ${n === 1 ? one : many}`;
 }
 
+/** Lowercases the first word for use mid-sentence, but keeps acronyms: "PDF editors", "AI capabilities", "trust and support". */
+export function lowerFirst(text: string): string {
+  return text.replace(/^\S+/, (w) => (w.length > 1 && w === w.toUpperCase() ? w : w.toLowerCase()));
+}
+
 export function termLabel(months: number): string {
   if (months === 1) return "billed monthly";
   if (months === 12) return "billed yearly";

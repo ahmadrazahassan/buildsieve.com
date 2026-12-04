@@ -33,3 +33,11 @@ All accessed October 28, 2026. Each fact also stores its source in the content f
 - https://www.pdffiller.com/en/dpa
 - https://blog.pdffiller.com/pdffiller-free-trial/ (pdfFiller's own trial guide, dated August 7, 2026)
 - Affiliate link check: https://www.awin1.com/cread.php?awinmid=94003&awinaffid=2705696 answered 302 to pdffiller.com
+
+## Sejda, Xodo, iLovePDF and Foxit PDF Editor, accessed December 4, 2026
+
+- https://www.sejda.com/pricing (prices stated in USD), https://www.sejda.com, https://www.sejda.com/pdf-editor, https://www.sejda.com/terms (effective March 28, 2026), https://www.sejda.com/security
+- https://xodo.com/pricing (yearly and monthly prices, plan comparison, FAQ; limited-time 55% first-year Suite offer), https://xodo.com/edit-pdf, https://xodo.com/legal (last modified July 17, 2025), https://xodo.com/data-processing-agreement
+- https://www.ilovepdf.com/pricing, https://www.ilovepdf.com (tool list), https://www.ilovepdf.com/edit-pdf, https://www.ilovepdf.com/merge_pdf, https://www.ilovepdf.com/help/terms
+- https://www.foxit.com/pdf-editor/ (plan cards showed PKR from our location; US prices from the FAQ, "US region as of July 2026"), https://www.foxit.com/support/refund-policy/
+- Left out: Smallpdf (prices did not load), Adobe Acrobat (site refused the browser), DocHub (pricing page rendered empty), Nitro (euro prices only, no US price on the page).

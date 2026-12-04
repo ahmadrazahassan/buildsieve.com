@@ -1,0 +1,217 @@
+slug: ilovepdf
+name: iLovePDF
+status: published
+verification: verified
+website: "https://www.ilovepdf.com"
+logo:
+  file: "/logos/ilovepdf.png"
+  page: "https://www.ilovepdf.com"
+  url: "https://www.ilovepdf.com/img/app-icon.png"
+  accessed: 2026-12-04
+vendor:
+  legalName: "ILOVEPDF, S.L., Barcelona (per the Terms & Conditions)"
+  status: active
+categories:
+  - pdf-editors
+summary: "Online PDF toolkit from Barcelona with a free tier. Premium costs $4 a month billed annually or $7 month-to-month, with AI tools and e-signatures."
+build:
+  - documents
+audience:
+  - freelancer
+  - small-business
+  - student
+  - nonprofit
+technicalLevel: no-code
+freePlan: true
+freePlanLimits: "Essential tools with limited document processing, limited batch processing and file size per task, and limited signature requests."
+trialDays: null
+refundDays: 0
+centralQuestion: "Is iLovePDF Premium the cheapest way to get every common PDF tool, signatures included?"
+bestFor: "Individuals and teams of up to 25 people who want every common PDF tool, signature requests and AI summaries for $48 a year per user."
+notIdealFor: "Anyone who wants a refund after changing their mind, since refunds cover only malfunctions iLovePDF cannot fix, and anyone who tends to miss renewal dates, since you must cancel at least seven days before the term ends."
+editorial: "iLovePDF, from ILOVEPDF, S.L. in Barcelona, is a set of more than 30 online tools with desktop and mobile apps. Premium costs $4 a month billed annually ($48 a year) or $7 month-to-month and unlocks every tool, unlimited processing, signature requests through iLoveSign and 2,000 AI credits. The catches sit in the terms: cancel at least seven days before renewal, and expect a refund only for a malfunction support cannot fix."
+pros:
+  - "Premium costs $4 a month billed annually, $48 a year per user."
+  - "A free tier gives access to the essential tools without paying."
+  - "Premium includes unlimited signature requests through iLoveSign."
+  - "The tool list includes OCR, redaction that permanently removes content, side-by-side comparison and automatic form field detection."
+  - "Files are deleted automatically within two hours of processing, except in iLoveSign."
+  - "ISO/IEC 27001 certified, according to the pricing page."
+cons:
+  - "Refunds cover only malfunctions iLovePDF cannot fix, requested within 15 days of payment."
+  - "You must cancel at least seven days before the term ends, or the subscription renews."
+  - "Editing existing text in a PDF is a Premium feature."
+  - "Premium is sold online for up to 25 users; larger teams go through sales."
+  - "The pages we read name no SOC 2 report and no data processing agreement."
+  - "We found no tool for asking questions about a document, only AI summaries and translation."
+review:
+  - id: tools
+    heading: "More than 30 tools, and an editor that now changes existing text"
+    body:
+      - "iLovePDF's home page lists merge, split, compress, conversion to and from Word, PowerPoint and Excel, PDF to JPG and back, editing, signing, watermarks, rotation, HTML to PDF, unlock and protect, page organizing, PDF/A, repair, page numbers, scanning from your phone, OCR, comparison, redaction, cropping, PDF forms, an AI summarizer, AI translation, PDF to Markdown and reusable workflows that chain tools together."
+      - "The Edit PDF tool adds text, images, shapes and drawings. Inside the editor, editing existing text is marked as a new Premium feature."
+      - "The service is run by ILOVEPDF, S.L., a Spanish company registered in Barcelona, according to its terms."
+    sources:
+      - title: "iLovePDF tools"
+        url: "https://www.ilovepdf.com"
+        accessed: 2026-12-04
+      - title: "iLovePDF Edit PDF"
+        url: "https://www.ilovepdf.com/edit-pdf"
+        accessed: 2026-12-04
+      - title: "iLovePDF Terms & Conditions"
+        url: "https://www.ilovepdf.com/help/terms"
+        accessed: 2026-12-04
+  - id: price
+    heading: "One paid plan for individuals and small teams"
+    body:
+      - "Premium costs $4 a month billed annually, $48 a year, or $7 on monthly billing, per user, for one to 25 users. Twelve months on monthly billing come to $84, so the annual plan saves $36 a year. Teams over 25 users get a Business plan with custom pricing, single sign-on and a dedicated account manager through sales."
+      - "Premium lists full access to every tool, unlimited document processing, the web, mobile and desktop apps, digital signatures, workflows, no ads, priority support, file processing in your choice of seven regions and 2,000 AI credits. The page does not say what one AI credit buys."
+      - "The cards show a dollar sign without a currency code from our location. The FAQ says prices include VAT depending on where you live, and the terms say payments from outside Spain may go to a foreign entity that iLovePDF authorizes. Students and academic staff can apply for a free year of Premium."
+    sources:
+      - title: "iLovePDF pricing"
+        url: "https://www.ilovepdf.com/pricing"
+        accessed: 2026-12-04
+      - title: "iLovePDF Terms & Conditions"
+        url: "https://www.ilovepdf.com/help/terms"
+        accessed: 2026-12-04
+  - id: signatures-ai
+    heading: "Signatures and AI"
+    body:
+      - "Signatures run through iLoveSign, part of the same account. Signing a document yourself is unlimited on every plan; requesting signatures from others is limited on Free and unlimited on Premium, which also includes five advanced electronic signatures. The comparison lists signature management, signed document custody, an audit trail, notifications and reminders, custom branding and templates for iLoveSign."
+      - "The AI tools are a summarizer and a translator that keeps the layout. The PDF Forms tool detects form fields automatically before you add text fields, checkboxes and lists. We found no AI chat for questions about a document."
+    sources:
+      - title: "iLovePDF pricing"
+        url: "https://www.ilovepdf.com/pricing"
+        accessed: 2026-12-04
+      - title: "iLovePDF tools"
+        url: "https://www.ilovepdf.com"
+        accessed: 2026-12-04
+  - id: renewal-refunds
+    heading: "Renewal, refunds and the seven-day rule"
+    body:
+      - "Premium renews automatically every month or year. The terms say you must cancel at least seven calendar days before the subscription expires; otherwise it renews indefinitely. If you pay annually and want only one year, cancel well ahead of that date."
+      - "Consumers have a 14-day right of withdrawal, but the terms say it ends early once you use, download or install the service. Otherwise amounts paid are non-refundable, with one exception: if a malfunction caused by iLovePDF stops you from using the service, you can contact support within 15 calendar days of payment, and you get a refund if support cannot fix it."
+      - "Canceling does not delete your account, so you can subscribe again later with the same login."
+    sources:
+      - title: "iLovePDF Terms & Conditions"
+        url: "https://www.ilovepdf.com/help/terms"
+        accessed: 2026-12-04
+  - id: data
+    heading: "Files, security and what is not stated"
+    body:
+      - "The terms say iLovePDF deletes your files automatically within two hours of processing, while the download link is live. Documents in iLoveSign follow that service's own storage terms."
+      - "The FAQ says documents are encrypted and processed under data protection rules including the GDPR, and the pricing page lists ISO 27001 certification and a choice of processing regions. We found no SOC 2 report and no data processing agreement on the pages we read; if you need either, ask before you subscribe."
+    sources:
+      - title: "iLovePDF Terms & Conditions"
+        url: "https://www.ilovepdf.com/help/terms"
+        accessed: 2026-12-04
+      - title: "iLovePDF pricing"
+        url: "https://www.ilovepdf.com/pricing"
+        accessed: 2026-12-04
+facts:
+  ai_summary:
+    value: "yes"
+    note: "AI Summarizer; Premium includes 2,000 AI credits."
+    source: "https://www.ilovepdf.com"
+    accessed: 2026-12-04
+  ai_ask_document:
+    value: unknown
+  ai_field_detection:
+    value: "yes"
+    note: "PDF Forms detects form fields automatically."
+    source: "https://www.ilovepdf.com"
+    accessed: 2026-12-04
+  edit_existing_text:
+    value: "yes"
+    note: "Premium feature, according to the editor."
+    source: "https://www.ilovepdf.com/edit-pdf"
+    accessed: 2026-12-04
+  ocr:
+    value: "yes"
+    source: "https://www.ilovepdf.com"
+    accessed: 2026-12-04
+  convert_office:
+    value: "yes"
+    note: "To and from Word, PowerPoint and Excel."
+    source: "https://www.ilovepdf.com"
+    accessed: 2026-12-04
+  redaction:
+    value: "yes"
+    note: "Redact PDF permanently removes sensitive text and graphics."
+    source: "https://www.ilovepdf.com"
+    accessed: 2026-12-04
+  compare_documents:
+    value: "yes"
+    note: "Side-by-side comparison of two versions."
+    source: "https://www.ilovepdf.com"
+    accessed: 2026-12-04
+  fillable_forms:
+    value: "yes"
+    source: "https://www.ilovepdf.com"
+    accessed: 2026-12-04
+  esignature_requests:
+    value: "yes"
+    note: "Through iLoveSign: limited on Free, unlimited on Premium."
+    source: "https://www.ilovepdf.com/pricing"
+    accessed: 2026-12-04
+  mobile_apps:
+    value: "yes"
+    note: "Premium covers the web, mobile and desktop apps."
+    source: "https://www.ilovepdf.com/pricing"
+    accessed: 2026-12-04
+  desktop_app:
+    value: "yes"
+    note: "Premium covers the web, mobile and desktop apps."
+    source: "https://www.ilovepdf.com/pricing"
+    accessed: 2026-12-04
+  cloud_integrations:
+    value: "yes"
+    note: "Google Drive and Dropbox file pickers on the tool pages."
+    source: "https://www.ilovepdf.com/merge_pdf"
+    accessed: 2026-12-04
+  download_after_cancel:
+    value: "yes"
+    note: "Nothing is held for the PDF tools: files are deleted within two hours of processing. iLoveSign documents follow separate terms."
+    source: "https://www.ilovepdf.com/help/terms"
+    accessed: 2026-12-04
+  human_support:
+    value: "yes"
+    note: "Basic support on Free, priority support on Premium."
+    source: "https://www.ilovepdf.com/pricing"
+    accessed: 2026-12-04
+  dpa:
+    value: unknown
+  soc2:
+    value: unknown
+    note: "The pricing page states ISO/IEC 27001 certification instead."
+plans:
+  - name: Premium (annual)
+    billing: yearly
+    termMonths: 12
+    introCents: 400
+    renewalCents: 400
+    upfrontCents: 4800
+    currencyShown: "$ (no currency code shown; viewed from outside the US)"
+    perSeat: true
+    limits:
+      - "All tools, unlimited processing"
+      - "Web, mobile and desktop apps"
+      - "Unlimited signature requests (iLoveSign)"
+      - "2,000 AI credits"
+      - "1 to 25 users"
+    note: "Billed $48 a year per user. Renews automatically unless canceled at least seven days before it expires (Terms & Conditions)."
+    source: "https://www.ilovepdf.com/pricing"
+    accessed: 2026-12-04
+  - name: Premium (monthly)
+    billing: monthly
+    termMonths: 1
+    introCents: 700
+    renewalCents: 700
+    currencyShown: "$ (no currency code shown; viewed from outside the US)"
+    perSeat: true
+    limits:
+      - "Same features as Premium (annual)"
+    source: "https://www.ilovepdf.com/pricing"
+    accessed: 2026-12-04
+published: 2026-12-04
+lastReviewed: 2026-12-04

@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { contrast } from "./contrast.ts";
 import { cheapestPaidPlan, costBreakdown, trueCost } from "./cost.ts";
 import { matchTools } from "./finder.ts";
-import { formatCents, formatDate } from "./format.ts";
+import { formatCents, formatDate, lowerFirst } from "./format.ts";
 import { resolveGo } from "./affiliate.ts";
 import { checkAffiliateLinks, checkGuards, lintCopy } from "./guards.ts";
 import type { Plan, Tool } from "./schema.ts";
@@ -60,6 +60,11 @@ describe("format", () => {
     expect(formatCents(2500)).toBe("$25");
   });
   it("formats US dates in UTC", () => expect(formatDate("2026-10-28")).toBe("October 28, 2026"));
+  it("lowercases the first word mid-sentence but keeps acronyms", () => {
+    expect(lowerFirst("PDF editors")).toBe("PDF editors");
+    expect(lowerFirst("AI capabilities")).toBe("AI capabilities");
+    expect(lowerFirst("Trust and support")).toBe("trust and support");
+  });
 });
 
 describe("true cost", () => {

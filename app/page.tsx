@@ -108,7 +108,7 @@ export default function HomePage() {
       <Panel tone="surface" className="mt-12 md:mt-16" aria-labelledby="by-category">
         <SectionHeading id="by-category" eyebrow="Categories" title="Builders by category" />
         <CategoryTabs
-          tabs={categories.map((c) => ({
+          tabs={categories.filter((c) => c.builder).map((c) => ({
             slug: c.slug,
             name: c.name,
             intro: c.intro,

@@ -1,0 +1,215 @@
+slug: sejda
+name: Sejda
+status: published
+verification: verified
+website: "https://www.sejda.com"
+logo:
+  file: "/logos/sejda.png"
+  page: "https://www.sejda.com"
+  url: "https://www.sejda.com/images/icon_128.png"
+  accessed: 2026-12-04
+vendor:
+  legalName: "Sejda BV, Amsterdam (per the Terms of Service)"
+  status: active
+categories:
+  - pdf-editors
+summary: "Online and desktop PDF editor from Amsterdam with a free tier. Desktop+Web costs $63 a year; Web alone is $7.50 a month or $5 for one week."
+build:
+  - documents
+audience:
+  - freelancer
+  - small-business
+  - student
+technicalLevel: no-code
+freePlan: true
+freePlanLimits: "No signup needed. Page and hourly limits, limited file uploads and tool-specific limits."
+trialDays: null
+refundDays: 0
+pricingGap: "The $5 Web Week Pass is a one-time charge for 7 days of Sejda Web and does not renew, so it is described in the review rather than listed as a plan."
+centralQuestion: "Is Sejda enough if you edit PDFs a few times a month and want the option to work offline?"
+bestFor: "Occasional users who want a free tier for small jobs, a one-week pass for a busy week, or an offline desktop editor for $63 a year."
+notIdealFor: "Anyone who needs AI tools, signature requests to other people or mobile apps, none of which the pages we read document, and anyone handling health, payment card or government ID data, which the terms forbid uploading."
+editorial: "Sejda is a plain PDF toolkit from Sejda BV in Amsterdam: an online editor that changes existing text, plus OCR, form creation, conversions and more than 30 other tools, and a desktop app that keeps files on your computer. The Desktop+Web plan costs $63 a year, about $5.25 a month, and a free tier covers small jobs. What it lacks, by its own documentation, are extras: the pages we read show no AI tools, no signature requests and no mobile apps."
+pros:
+  - "Desktop+Web Annual costs $63 a year, about $5.25 a month, for both the online tools and the desktop app."
+  - "A free tier works without signing up, within page, hourly and file size limits."
+  - "The $5 Web Week Pass is a one-time charge that does not renew."
+  - "Sejda Desktop processes files on your computer without uploading them, on Windows, macOS and Linux."
+  - "The editor changes existing PDF text, and separate tools run OCR and create fillable forms."
+  - "The online editor opens files from Dropbox, Google Drive and OneDrive."
+cons:
+  - "No refunds unless the law requires one, such as the 14-day withdrawal right for consumers in the EU."
+  - "The pages we read list no AI tools, no signature requests to other people and no mobile apps."
+  - "Conversion to PDF covers Word, images and HTML; Excel and PowerPoint are converted from PDF only."
+  - "Web Monthly at $7.50 does not include the desktop app."
+  - "The terms forbid uploading health, payment card, government ID and other sensitive personal data."
+  - "The security page names no certification such as SOC 2 or ISO 27001."
+review:
+  - id: toolkit
+    heading: "A toolkit with an editor in the middle"
+    body:
+      - "Sejda's home page lists more than 30 tools around its PDF editor. The editor adds text, links, images and shapes, edits existing PDF text, finds and replaces words, whites out parts of a page and fills and signs forms. Around it sit tools to merge, split by pages, bookmarks, size or text, compress, crop, deskew scans, add Bates numbers, headers and page numbers, watermark, protect and unlock files."
+      - "There are two ways to use it. Sejda Web runs in the browser and processes files on Sejda's servers, which the home page says delete them permanently after processing. Sejda Desktop is an app for Windows, macOS and Linux with the same features, and the files never leave your computer."
+      - "Sejda is run by Sejda BV, a Dutch company registered in Amsterdam, according to its terms."
+    sources:
+      - title: "Sejda home page and tool list"
+        url: "https://www.sejda.com"
+        accessed: 2026-12-04
+      - title: "Sejda Terms of Service (effective March 28, 2026)"
+        url: "https://www.sejda.com/terms"
+        accessed: 2026-12-04
+  - id: price
+    heading: "Three ways to pay, and one of them does not renew"
+    body:
+      - "The pricing page shows prices in USD. The Web Week Pass costs $5 for 7 days of Sejda Web. It is a one-time charge, not a subscription, and it drops back to the free tier after the week. Web Monthly costs $7.50 a month and recurs until you cancel; it does not include Sejda Desktop. Desktop+Web Annual costs $63 a year and covers both, which the page labels a 30% saving over monthly."
+      - "If you have one busy week of merging and editing scans, the $5 pass is the cheapest option. If you work with PDFs all year, the annual plan costs $63 against $90 for twelve months of Web Monthly, and adds the desktop app."
+      - "Every paid plan lifts the page and hourly limits and adds OCR for documents up to 100 pages, processing several files at once, up to 21 minutes per task, uploads up to 500 MB per file and email support. The terms say you pay in US dollars and that prices include EU VAT where it applies."
+    sources:
+      - title: "Sejda pricing and upgrade"
+        url: "https://www.sejda.com/pricing"
+        accessed: 2026-12-04
+      - title: "Sejda Terms of Service (effective March 28, 2026)"
+        url: "https://www.sejda.com/terms"
+        accessed: 2026-12-04
+  - id: free
+    heading: "What the free tier allows"
+    body:
+      - "The free tier needs no account. The pricing page describes its limits only in general terms: page and hourly limits, limited file uploads and tool-specific limits, without numbers. If your jobs are large, compare against the paid limits instead: OCR up to 100 pages per document and uploads up to 500 MB per file."
+      - "Sejda Desktop also has a free version with the same kind of limits; the annual plan unlocks it fully for a year."
+    sources:
+      - title: "Sejda pricing and upgrade"
+        url: "https://www.sejda.com/pricing"
+        accessed: 2026-12-04
+  - id: features
+    heading: "Editing, forms and conversion, but no extras"
+    body:
+      - "The tool list covers the core jobs: editing existing text, a Create Forms tool that makes existing PDFs fillable, OCR that turns scans into searchable text, and conversion from PDF to Word, Excel, PowerPoint, images and plain text. Conversion to PDF covers Word documents, images and HTML pages."
+      - "The online editor's page offers files from Dropbox, Google Drive and OneDrive, and the resources menu lists Sejda for G Suite."
+      - "What the pages we read do not show is just as relevant: no AI tools, no way to send a document to other people for their signatures, no redaction tool and no mobile apps. Fill & Sign adds your own signature, and the terms add that Sejda does not promise those signatures are legally binding in your country."
+    sources:
+      - title: "Sejda home page and tool list"
+        url: "https://www.sejda.com"
+        accessed: 2026-12-04
+      - title: "Sejda PDF editor"
+        url: "https://www.sejda.com/pdf-editor"
+        accessed: 2026-12-04
+      - title: "Sejda Terms of Service (effective March 28, 2026)"
+        url: "https://www.sejda.com/terms"
+        accessed: 2026-12-04
+  - id: terms
+    heading: "Renewal, refunds and the data you may not upload"
+    body:
+      - "Monthly and annual plans renew automatically for the same term at the then-current rate until you cancel at sejda.com/account. Canceling stops the plan at the end of the billing cycle and earns no credit or refund. If you want only one month or one year, the pricing FAQ suggests turning off auto-renewal right after you sign up."
+      - "Refunds are issued only where the law requires them; the terms give the example of the 14-day withdrawal right for consumers in the EU. Disputing a valid card payment gets your account banned permanently."
+      - "The terms forbid uploading sensitive personal information: special categories of personal data under the GDPR, health information regulated by HIPAA, payment card data, social security, driver's license and other government ID numbers. That rules Sejda Web out for medical, HR and finance paperwork with that kind of data."
+      - "Liability is capped at what you paid in the 12 months before a claim, and at $20 for free use. Dutch law applies, with the courts in Amsterdam. The terms took effect March 28, 2026."
+    sources:
+      - title: "Sejda Terms of Service (effective March 28, 2026)"
+        url: "https://www.sejda.com/terms"
+        accessed: 2026-12-04
+      - title: "Sejda pricing and upgrade"
+        url: "https://www.sejda.com/pricing"
+        accessed: 2026-12-04
+  - id: security
+    heading: "Security statements"
+    body:
+      - "Sejda's security page says all traffic uses HTTPS, documents are encrypted in transit and at rest, login passwords are stored one-way encrypted, employees do not open your documents without your consent, and card data stays with PCI-compliant payment processors."
+      - "The page names no outside certification or audit, such as SOC 2 or ISO 27001, and we found no data processing agreement on the pages we read. If your organization needs either, ask Sejda before you upload, or use Sejda Desktop, which keeps files on your computer."
+    sources:
+      - title: "Security at Sejda"
+        url: "https://www.sejda.com/security"
+        accessed: 2026-12-04
+facts:
+  ai_summary:
+    value: unknown
+  ai_ask_document:
+    value: unknown
+  ai_field_detection:
+    value: unknown
+  edit_existing_text:
+    value: "yes"
+    note: "The PDF Editor edits existing PDF text."
+    source: "https://www.sejda.com"
+    accessed: 2026-12-04
+  ocr:
+    value: "yes"
+    note: "Up to 100 pages per document on paid plans."
+    source: "https://www.sejda.com/pricing"
+    accessed: 2026-12-04
+  convert_office:
+    value: partly
+    note: "PDF to Word, Excel and PowerPoint; to PDF only from Word, images and HTML."
+    source: "https://www.sejda.com"
+    accessed: 2026-12-04
+  redaction:
+    value: unknown
+  compare_documents:
+    value: unknown
+  fillable_forms:
+    value: "yes"
+    note: "Create Forms makes existing PDFs fillable."
+    source: "https://www.sejda.com"
+    accessed: 2026-12-04
+  esignature_requests:
+    value: unknown
+  mobile_apps:
+    value: unknown
+  desktop_app:
+    value: "yes"
+    note: "Sejda Desktop for Windows, macOS and Linux; full use with Desktop+Web Annual."
+    source: "https://www.sejda.com"
+    accessed: 2026-12-04
+  cloud_integrations:
+    value: "yes"
+    note: "Open files from Dropbox, Google Drive and OneDrive in the online editor."
+    source: "https://www.sejda.com/pdf-editor"
+    accessed: 2026-12-04
+  download_after_cancel:
+    value: "yes"
+    note: "Nothing is held back: Sejda Web deletes files after processing, and Desktop works on local files."
+    source: "https://www.sejda.com"
+    accessed: 2026-12-04
+  human_support:
+    value: "yes"
+    note: "Email support on paid plans."
+    source: "https://www.sejda.com/pricing"
+    accessed: 2026-12-04
+  dpa:
+    value: unknown
+  soc2:
+    value: unknown
+    note: "The security page names no certification."
+plans:
+  - name: Web Monthly
+    billing: monthly
+    termMonths: 1
+    introCents: 750
+    renewalCents: 750
+    currencyShown: "USD (stated on the page)"
+    perSeat: false
+    limits:
+      - "Sejda Web only, no desktop app"
+      - "Unlimited documents, no page or hourly limits"
+      - "OCR up to 100 pages, files up to 500 MB"
+      - "Email support"
+    note: "Recurs until you cancel (Terms of Service, section 6.2)."
+    source: "https://www.sejda.com/pricing"
+    accessed: 2026-12-04
+  - name: Desktop+Web Annual
+    billing: yearly
+    termMonths: 12
+    introCents: 525
+    renewalCents: 525
+    upfrontCents: 6300
+    currencyShown: "USD (stated on the page)"
+    perSeat: false
+    limits:
+      - "Sejda Web and a year of Sejda Desktop"
+      - "Unlimited documents, no page or hourly limits"
+      - "OCR up to 100 pages, files up to 500 MB"
+      - "Email support"
+    note: "One payment of $63 a year. Renews automatically at the then-current rate (Terms of Service, section 6.2)."
+    source: "https://www.sejda.com/pricing"
+    accessed: 2026-12-04
+published: 2026-12-04
+lastReviewed: 2026-12-04

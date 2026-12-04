@@ -29,3 +29,8 @@ All research done on October 28, 2026 from the vendors' own pages. Owner sign-of
 | --- | --- | --- |
 | pdfFiller | verified | Annual and month-to-month USD prices, Business tab prices, terms, security page and trial guide read on December 4, 2026. Owner sign-off: not yet recorded |
 | PDF editors category | published, not live | Needs five published profiles before its page appears |
+| Sejda | verified | USD prices stated on the page; Week Pass described, not stored as a plan |
+| Xodo | verified | First-year Suite offer stored as intro price with standard renewal |
+| iLovePDF | verified | $ without currency code from our location |
+| Foxit PDF Editor | verified, partial price | Only PDF Editor+ has a US price (Foxit FAQ); cards showed PKR |
+| PDF editors category | live | Five published profiles since December 4, 2026 |
